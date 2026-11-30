@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Otokart — Yasal Belgeler / Legal
+title: OtoKart — Yasal Belgeler / Legal
 ---
 
-# Otokart — Yasal Belgeler / Legal
+# OtoKart — Yasal Belgeler / Legal
 
 ## Gizlilik Politikası ve KVKK Aydınlatma Metni / Privacy Policy
 
@@ -22,7 +22,7 @@ title: Otokart — Yasal Belgeler / Legal
 
 ## İletişim / Contact
 
-📧 [iletisim@otokart.info](mailto:iletisim@otokart.info)
+📧 [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com)
 
 Veri sorumlusu / Data controller: Mehmet Tuğberk Özsoy
 

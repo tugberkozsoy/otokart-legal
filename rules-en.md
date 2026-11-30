@@ -4,9 +4,9 @@ title: "Community Rules"
 permalink: /rules-en/
 ---
 
-# Otokart — Community Rules
+# OtoKart — Community Rules
 
-**Last updated:** 22.11.2026
+**Last updated:** 30.11.2026
 
 *This is a translation. In case of any discrepancy, the Turkish version prevails.*
 
@@ -14,9 +14,9 @@ permalink: /rules-en/
 
 ---
 
-## 1. What Otokart is
+## 1. What OtoKart is
 
-On Otokart you photograph real vehicles you see on the street, collect their cards and share them with other car enthusiasts. To keep the community safe and enjoyable for everyone, you must follow these rules. By joining the community you accept them.
+On OtoKart you photograph real vehicles you see on the street, collect their cards and share them with other car enthusiasts. To keep the community safe and enjoyable for everyone, you must follow these rules. By joining the community you accept them.
 
 ## 2. What you can share
 
@@ -34,7 +34,7 @@ Other people's personal information (plates, faces, phone numbers, addresses); a
 
 Comments, card captions and profile bios are public and checked automatically before publication. You may share your own social media accounts (such as Instagram, TikTok, YouTube or VSCO) in your bio, captions and comments. Phone numbers, email addresses, home addresses, school names, age and other details that identify you or someone else, and other people's accounts, may not be shared. Opinions, criticism and jokes about cars are welcome; insulting, mocking, harassing, threatening or persistently bothering people is prohibited.
 
-Advertising, selling, links other than social media profiles (websites, shops, group or channel invites), promoting your own account in comments on other people's cards, and engagement spam such as 'follow for follow' or mass liking are prohibited. Spreading your invite code in comments and captions, or inflating invites with fake accounts, is also prohibited; invite badges may be revoked.
+Advertising, selling, links other than social media profiles (websites, shops, group or channel invites), promoting your own account in comments on other people's cards, and engagement spam such as 'follow for follow' or mass liking are prohibited. Spreading your invite code in comments and captions, or inflating invites with fake accounts, is also prohibited; invite badges may be revoked. Winning duels or inflating league points with fake or secondary accounts is also prohibited; badges and league tier may be revoked and the account may be suspended.
 
 A caption can have up to 5 #hashtags; hashtags are visible to everyone in search and follow the same rules. Hashtags that target a person, carry personal information, or are misleading or irrelevant (used only to stand out) are not allowed; hashtags that break the rules are disabled.
 
@@ -50,14 +50,14 @@ If you see an inappropriate photo or user, report it from the ••• menu on 
 
 You can block a user from the same menu: you will not see each other's profiles or photos. You can unblock under Profile > Settings > Blocked users.
 
-If your photo, comment or bio is hidden under the rules, you are told why and can appeal from the notification in the app within 30 days. If your photo was unfairly rejected when sharing, you can write to [iletisim@otokart.info](mailto:iletisim@otokart.info).
+If your photo, comment or bio is hidden under the rules, you are told why and can appeal from the notification in the app within 30 days. If your photo was unfairly rejected when sharing, you can write to [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com).
 
 ## 7. Your photos
 
-You retain the rights to the photos you share. By sharing, you allow Otokart to show them to other users in the app according to your photo setting. When you turn sharing off or delete your account, your photos are deleted from the server.
+You retain the rights to the photos you share. By sharing, you allow OtoKart to show them to other users in the app according to your photo setting. When you turn sharing off or delete your account, your photos are deleted from the server.
 
 ## 8. Age and contact
 
-You must be at least 13 years old to use Otokart.
+You must be at least 13 years old to use OtoKart.
 
-Questions and reports: [iletisim@otokart.info](mailto:iletisim@otokart.info). Last updated: 22.11.2026.
+Questions and reports: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 30.11.2026.

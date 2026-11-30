@@ -4,9 +4,9 @@ title: "Gizlilik Politikası ve KVKK Aydınlatma Metni"
 permalink: /privacy-tr/
 ---
 
-# Otokart — Gizlilik Politikası ve KVKK Aydınlatma Metni
+# OtoKart — Gizlilik Politikası ve KVKK Aydınlatma Metni
 
-**Son güncelleme:** 22.11.2026
+**Son güncelleme:** 30.11.2026
 
 🇬🇧 English: [/otokart-legal/privacy-en/](/otokart-legal/privacy-en/)
 
@@ -14,9 +14,9 @@ permalink: /privacy-tr/
 
 ## 1. Veri sorumlusu
 
-Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m. 10 uyarınca hazırlanmış aydınlatma metni ve Otokart'ın gizlilik politikasıdır. Otokart uygulamasında işlenen kişisel verilerin veri sorumlusu Mehmet Tuğberk Özsoy'dur.
+Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m. 10 uyarınca hazırlanmış aydınlatma metni ve OtoKart'ın gizlilik politikasıdır. OtoKart uygulamasında işlenen kişisel verilerin veri sorumlusu Mehmet Tuğberk Özsoy'dur.
 
-İletişim: [iletisim@otokart.info](mailto:iletisim@otokart.info)
+İletişim: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com)
 
 ## 2. Hangi verileri işliyoruz
 
@@ -24,23 +24,29 @@ Hesap: Apple ile giriş yaptığında Apple'ın uygulamaya özel verdiği kullan
 
 Topluluk profili: seçtiğin kullanıcı adı, isteğe bağlı olarak seçtiğin il, avatarın (simge ve renk ya da profil fotoğrafı), isteğe bağlı biyografin (en çok 150 karakterlik tanıtım yazısı) ve vitrinine koyduğun kartlar.
 
-Kartlar: tanınan aracın marka, model ve sürüm bilgisi, nadirliği, puanı, kaydedildiği tarih, doğrulanma durumu ve bir aracı Otokart'ta ilk bulan kişi kaydı.
+Kartlar: tanınan aracın marka, model ve sürüm bilgisi, nadirliği, puanı, kaydedildiği tarih, doğrulanma durumu ve bir aracı OtoKart'ta ilk bulan kişi kaydı.
 
-Tanıma fotoğrafları: aracı tanımak için çektiğin ya da seçtiğin fotoğraf, plakalar ve yüzler telefonda otomatik olarak bulanıklaştırıldıktan sonra sunucuya ve yapay zekâ hizmet sağlayıcısına gönderilir. Tanıma bittikten sonra sunucuda saklanmaz.
+Tanıma fotoğrafları: aracı tanımak için çektiğin ya da seçtiğin fotoğraf, plakalar ve yüzler telefonda otomatik olarak bulanıklaştırıldıktan sonra sunucuya ve yapay zekâ hizmet sağlayıcısına gönderilir. Tanıma bittikten sonra sunucuda saklanmaz. Spor ve performans sürümü gibi özel araçlarda doğrulama birkaç saat sürebilir; bu sırada fotoğraf yalnızca yapay zekâ hizmet sağlayıcısında doğrulama için bekler, bizim sunucumuzda tutulmaz.
 
-Paylaşılan fotoğraflar: kamerayla çekip doğrulanan kartlarının fotoğrafı (plakası ve yüzleri bulanıklaştırılmış hâli), fotoğraf ayarına göre Keşfet'te ve profilinde gösterilmek üzere sunucuda saklanır. Her fotoğraf yayınlanmadan önce gerçek araç fotoğrafı olup olmadığı, uygunsuz içerik, okunabilir plaka ve net yüz bakımından otomatik olarak denetlenir.
+Paylaşılan fotoğraflar: kamerayla çekip doğrulanan kartlarının fotoğrafı (plakası ve yüzleri bulanıklaştırılmış hâli), fotoğraf ayarına göre Keşfet'te ve profilinde gösterilmek üzere sunucuda saklanır. Her fotoğraf yayınlanmadan önce gerçek araç fotoğrafı olup olmadığı, uygunsuz içerik, okunabilir plaka ve net yüz bakımından otomatik olarak denetlenir. Galeriden eklediğin kartların fotoğrafları sunucuya gönderilmez; bu kartları profilinde yalnızca sen görürsün.
 
 Profil fotoğrafı: profil fotoğrafı eklersen fotoğraf, uygunsuz içerik denetiminden geçtikten sonra sunucuda saklanır ve diğer kullanıcılara gösterilir.
 
-Topluluk etkileşimleri: takip ettiğin ve seni takip eden kişiler, beğenilerin, kaydettiğin paylaşımlar (listeni yalnızca sen görürsün; kartın sahibine bildirilmez), yazdığın yorumlar ve kart açıklamaların (içindeki #etiketler dahil), bu etkileşimlerden üretilen uygulama içi bildirimler, engellediğin kullanıcılar, yaptığın şikâyetler ve hakkındaki şikâyetler. Uygulamada kullanıcılar arası özel mesajlaşma yoktur; bütün etkileşimler herkese açık ve denetlenebilir alanlardadır. Davet: davet kodun, kodunla katılan kişi sayısı ve seni davet eden kişi. Bir kodu girdiğinde davet edeni takip etmeye başlarsın ve bu takip ona bildirim olarak gider.
+Topluluk etkileşimleri: takip ettiğin ve seni takip eden kişiler, beğenilerin (seni takip edenler, beğendiğin bir kartın altında adını görebilir; beğeni sayısı yalnızca kartın sahibine görünür), kaydettiğin paylaşımlar (listeni yalnızca sen görürsün; kartın sahibine bildirilmez), yazdığın yorumlar ve kart açıklamaların (içindeki #etiketler dahil), yeniden paylaştığın kartlar ve paylaşırken eklediğin kısa notlar (kart sahibinin adıyla görünür ve ona bildirim gider; yalnızca fotoğrafı herkese açık kartlar paylaşılabilir, kart sahibi bunu kapatabilir), bu etkileşimlerden üretilen uygulama içi bildirimler, engellediğin kullanıcılar, yaptığın şikâyetler ve hakkındaki şikâyetler. Uygulamada kullanıcılar arası özel mesajlaşma yoktur; bütün etkileşimler herkese açık ve denetlenebilir alanlardadır. Davet: davet kodun, kodunla katılan kişi sayısı ve seni davet eden kişi. Bir kodu girdiğinde davet edeni takip etmeye başlarsın ve bu takip ona bildirim olarak gider.
 
-Anlık bildirimler: bildirim izni verdiysen ve topluluğa katıldıysan, Apple'ın bu uygulama ve cihaz için verdiği bildirim anahtarı; yalnızca seni ilgilendiren olayları (yeni takipçi, beğeni, yorum) telefonuna bildirmek için. Bildirim metninde yorumun içeriği yer almaz. Bildirim türlerini Profil > Ayarlar > Bildirimler bölümünden kapatabilirsin.
+Rekabet: haftalık ligdeki kademen, grubun, haftalık lig puanın ve sıran; kart düellolarında seçtiğin kartlar (araç bilgileri ve tanıma sırasında sunucuda üretilen teknik değerler: güç, 0-100, azami hız, model yılı), rakibin, tur sonuçları ve kazanan. Düellolar yalnızca karşılıklı takipleştiğin kişilerle oynanır. Seri kalkanı, düello ödülleri ve rozetler telefonunda hesaplanır.
 
-Kart sorun bildirimleri: bir kartındaki hatayı bildirdiğinde seçtiğin sorun türü, yazdığın açıklama ve önerin, kartın araç bilgileri (marka, model, nesil, sürüm, teknik değerler, nadirlik), tanımadaki adaylar ve uygulama sürümü. Fotoğrafın gönderilmez; kart herkese açık paylaşıldıysa yalnızca paylaşılan fotoğrafın bağlantı anahtarı eklenir. Bildirimleri yalnızca Otokart ekibi okur ve yalnızca tanımayı ve araç bilgilerini düzeltmek için kullanılır.
+Çökme ve hata raporları: uygulama çökerse, donarsa ya da bir hata oluşursa ve Profil > Ayarlar > Çökme raporları açıksa (varsayılan açık), hatanın teknik kaydı (hata türü, ilgili kod satırları, uygulamanın son birkaç adımı), cihaz modeli, iOS ve uygulama sürümü, dil ve saat dilimi ile uygulamaya özel rastgele bir kurulum numarası gönderilir. Kullanıcı adın, hesap kimliğin, fotoğrafların, konumun ve IP adresin gönderilmez; ekran görüntüsü ya da ekran kaydı alınmaz. Raporlar yalnızca açılıştaki koşulları kabul ettikten sonra gönderilir.
+
+Anlık bildirimler: bildirim izni verdiysen ve topluluğa katıldıysan, Apple'ın bu uygulama ve cihaz için verdiği bildirim anahtarı; yalnızca seni ilgilendiren olayları (yeni takipçi, beğeni, yorum, düello daveti ve sonucu) telefonuna bildirmek için. Bildirim metninde yorumun içeriği yer almaz. Bildirim türlerini Profil > Ayarlar > Bildirimler bölümünden kapatabilirsin.
+
+Kart sorun bildirimleri: bir kartındaki hatayı bildirdiğinde seçtiğin sorun türü, yazdığın açıklama ve önerin, kartın araç bilgileri (marka, model, nesil, sürüm, teknik değerler, nadirlik), tanımadaki adaylar ve uygulama sürümü. Fotoğrafın gönderilmez; kart herkese açık paylaşıldıysa yalnızca paylaşılan fotoğrafın bağlantı anahtarı eklenir. Bildirimleri yalnızca OtoKart ekibi okur ve yalnızca tanımayı ve araç bilgilerini düzeltmek için kullanılır.
+
+OtoKart Plus aboneliği: abone olursan ya da hediye Plus kazanırsan (örneğin davet ödülü) hangi planı aldığın, deneme ve abonelik başlangıç ve bitiş tarihleri, yenileme ve iptal durumu, işlem kimlikleri ve bunların bağlı olduğu OtoKart kullanıcı kimliğin. Ödeme bilgilerin (kart numarası vb.) Apple'da kalır; bize ve hizmet sağlayıcılarımıza gelmez.
 
 Güvenlik ve trafik kayıtları: tanıma ve paylaşım isteklerinin zamanı, sonucu ve işlem miktarı, günlük sınırları uygulamak ve kötüye kullanımı önlemek için tutulur. Fotoğraf ve profil fotoğrafı paylaşımlarında, 5651 sayılı Kanun kapsamındaki yükümlülükler için paylaşımın zamanı, hesap kimliği ve IP adresi kaydedilir. Sunucu altyapısı, bağlantı sırasında IP adresi gibi teknik kayıtları sınırlı süre tutabilir.
 
-Otokart özel nitelikli kişisel veri (sağlık, biyometrik veri vb.) toplamaz. Fotoğraflardaki yüzler tanınmaz, eşleştirilmez; yalnızca bulanıklaştırılmak için bulunur.
+OtoKart özel nitelikli kişisel veri (sağlık, biyometrik veri vb.) toplamaz. Fotoğraflardaki yüzler tanınmaz, eşleştirilmez; yalnızca bulanıklaştırılmak için bulunur.
 
 ## 3. Telefonunda kalan veriler
 
@@ -48,21 +54,23 @@ Kartın çekildiği konum, garajındaki fotoğrafların orijinalleri, bildirim t
 
 ## 4. İşleme amaçları
 
-Fotoğraftaki aracı tanımak ve kartını oluşturmak; puan, sıralama, arkadaşlar, vitrin ve Keşfet gibi topluluk özelliklerini sunmak; hileyi, kötüye kullanımı ve uygunsuz içeriği önlemek; hesabının ve hizmetin güvenliğini sağlamak; şikâyetleri ve kart sorun bildirimlerini incelemek, tanımayı ve araç bilgilerini düzeltmek; yasal yükümlülükleri yerine getirmek.
+Fotoğraftaki aracı tanımak ve kartını oluşturmak; puan, sıralama, arkadaşlar, vitrin ve Keşfet gibi topluluk özelliklerini sunmak; hileyi, kötüye kullanımı ve uygunsuz içeriği önlemek; hesabının ve hizmetin güvenliğini sağlamak; şikâyetleri ve kart sorun bildirimlerini incelemek, tanımayı ve araç bilgilerini düzeltmek; yasal yükümlülükleri yerine getirmek; OtoKart Plus aboneliğini ve hediye Plus günlerini yönetmek, abonelere tanınan hakları (günlük spot sayısı, anında doğrulama, Plus görünümü) uygulamak.
 
 ## 5. Toplama yöntemi ve hukuki sebepler
 
 Veriler, uygulamayı kullanırken senin girdiğin bilgilerden ve çektiğin fotoğraflardan elektronik ortamda, otomatik yollarla toplanır.
 
-Veriler; KVKK m. 5/2-c uyarınca uygulamanın sunulması için (sözleşmenin kurulması ve ifası), m. 5/2-f uyarınca güvenlik, hile ve kötüye kullanımın önlenmesi için (meşru menfaat), m. 5/2-ç uyarınca yasal yükümlülüklerin (5651 sayılı Kanun kapsamındaki trafik bilgisi saklama dahil) yerine getirilmesi ve m. 5/2-e uyarınca bir hakkın tesisi, kullanılması ya da korunması için işlenir.
+Veriler; KVKK m. 5/2-c uyarınca uygulamanın sunulması için (sözleşmenin kurulması ve ifası), m. 5/2-f uyarınca güvenlik, hile ve kötüye kullanımın önlenmesi için (meşru menfaat), m. 5/2-ç uyarınca yasal yükümlülüklerin (5651 sayılı Kanun kapsamındaki trafik bilgisi saklama dahil) yerine getirilmesi ve m. 5/2-e uyarınca bir hakkın tesisi, kullanılması ya da korunması için işlenir. Çökme ve hata raporları m. 5/2-f uyarınca uygulamanın düzgün çalışmasını sağlamak için (meşru menfaat) işlenir; Profil > Ayarlar > Çökme raporları ile istediğin an kapatabilirsin.
 
 Fotoğraf paylaşımı ve profil fotoğrafı senin tercihine bağlıdır: fotoğraf paylaşımını Profil > Ayarlar > Fotoğraflarımı kim görsün bölümünden istediğin an kapatabilir, profil fotoğrafını kaldırabilirsin.
 
 Kart görselini ya da hikâye görselini Instagram, WhatsApp gibi başka uygulamalarda paylaşmak senin tercihindir: görsel, paylaşım menüsünde seçtiğin uygulamaya gönderilir ve o uygulamanın koşullarına tabidir. Hikâye görselinde kartın, kullanıcı adın ve davet kodun bulunur; konum ve şehir bulunmaz.
 
+Abonelik verileri, satın aldığın hizmetin sunulması için (KVKK m. 5/2-c) ve vergi ve muhasebe kayıtları için kanunlarda öngörülmesi nedeniyle (m. 5/2-a, m. 5/2-ç) işlenir.
+
 ## 6. Otomatik denetim
 
-Paylaşılacak fotoğraflar, profil fotoğrafları, yorumlar ve kart açıklamaları yapay zekâ ile otomatik olarak denetlenir; yorum ve açıklamalar ayrıca bir kelime filtresinden geçer. Denetimden geçmeyen içerik yayınlanmaz. Bu denetim hata yapabilir. İçeriğinin haksız yere reddedildiğini düşünürsen [iletisim@otokart.info](mailto:iletisim@otokart.info) adresine yazarak itiraz edebilirsin; itirazın bir insan tarafından incelenir.
+Paylaşılacak fotoğraflar, profil fotoğrafları, yorumlar ve kart açıklamaları yapay zekâ ile otomatik olarak denetlenir; yorum ve açıklamalar ayrıca bir kelime filtresinden geçer. Denetimden geçmeyen içerik yayınlanmaz. Bu denetim hata yapabilir. İçeriğinin haksız yere reddedildiğini düşünürsen [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com) adresine yazarak itiraz edebilirsin; itirazın bir insan tarafından incelenir.
 
 ## 7. Kimlere aktarılır
 
@@ -72,19 +80,23 @@ Anthropic: yapay zekâ ile araç tanıma; paylaşılacak fotoğrafların, yoruml
 
 Apple: Apple ile giriş ve anlık bildirimlerin iletilmesi (Apple Push Notification service).
 
+Sentry (Functional Software, Inc.): çökme ve hata raporlarının toplanması. Veriler Avrupa Birliği'nde (Almanya) saklanır; hizmet sağlayıcı ABD merkezlidir.
+
+RevenueCat, Inc.: App Store aboneliklerinin doğrulanması ve yönetimi. Yalnızca OtoKart kullanıcı kimliğin ve abonelik işlem bilgileri işlenir; hizmet sağlayıcı ABD merkezlidir.
+
 Yurt dışına aktarım, KVKK m. 9'daki şartlara uygun olarak yapılır.
 
-Diğer kullanıcılar: kullanıcı adın, ilin, avatarın, biyografin, puanların, kartların (konum hariç), vitrinin, kart açıklamaların ve içindeki #etiketler (etiketler ve kartlarının marka/model bilgisi aramada da bulunur), yorumların ve fotoğraf ayarına göre paylaşılan fotoğrafların uygulamada görünür. Takipçi ve takip sayılarını, listelerini, kartlarının beğeni sayısını ve kaydettiğin paylaşımları yalnızca sen görürsün.
+Diğer kullanıcılar: kullanıcı adın, ilin, avatarın, biyografin, puanların, kartların (konum hariç), vitrinin, kart açıklamaların ve içindeki #etiketler (etiketler ve kartlarının marka/model bilgisi aramada da bulunur), yorumların ve fotoğraf ayarına göre paylaşılan fotoğrafların uygulamada görünür. Haftalık lig grubundaki kişiler kullanıcı adını, avatarını, ilini ve haftalık lig puanını; düello rakibin düello bittiğinde seçtiğin kartları ve sonucu görür. Günün aranan aracını bulduğunda kartın, fotoğraf ayarına göre, o günün bulanlar listesinde de görünür. Takipçi ve takip sayılarını, listelerini, kartlarının beğeni sayısını ve kaydettiğin paylaşımları yalnızca sen görürsün; OtoKart Plus üyesiysen kullanıcı adının yanında Plus rozeti.
 
 Yetkili kurum ve kuruluşlar: yasal bir zorunluluk olduğunda ve yalnızca gerektiği ölçüde.
 
-Kişisel verilerin satılmaz; reklam, profilleme ya da uygulamalar arası takip için kullanılmaz. Uygulamada reklam ve üçüncü taraf analiz aracı yoktur.
+Kişisel verilerin satılmaz; reklam, profilleme ya da uygulamalar arası takip için kullanılmaz. Uygulamada reklam ve kullanım davranışını izleyen analiz aracı yoktur; üçüncü taraf hizmet olarak yalnızca çökme raporları için Sentry kullanılır.
 
 ## 8. Saklama süresi ve silme
 
-Verilerin hesabın açık olduğu sürece saklanır. Profil > Ayarlar > Hesabımı sil ile hesabını sildiğinde profilin, sunucudaki kart kayıtların, paylaştığın fotoğraflar, profil fotoğrafın, arkadaşlıkların ve hesabına bağlı kayıtlar kalıcı olarak silinir ve Otokart'ın Apple ile giriş yetkisi Apple'da iptal edilir. Paylaşımı kapattığında sunucudaki fotoğrafların silinir.
+Verilerin hesabın açık olduğu sürece saklanır. Profil > Ayarlar > Hesabımı sil ile hesabını sildiğinde profilin, sunucudaki kart kayıtların, paylaştığın fotoğraflar, profil fotoğrafın, arkadaşlıkların ve hesabına bağlı kayıtlar kalıcı olarak silinir ve OtoKart'ın Apple ile giriş yetkisi Apple'da iptal edilir. Paylaşımı kapattığında sunucudaki fotoğrafların silinir.
 
-Saklama süreleri: tanıma güvenlik kayıtları 90 gün; uygulama içi bildirimler 90 gün; günlük kota sayaçları ve tanıma adayları 30 gün; şikâyet kayıtları, kart sorun bildirimleri, gizleme gerekçeleri ve itirazlar 1 yıl; denetim kararlarının kayıtları 13 ay; yorumlar, beğeniler, kaydedilenler, takipler, davet kayıtları, biyografi ve kart açıklamaları (etiketleriyle) sen silene ya da hesabını silene kadar; kaydettiğin bir kart silinirse kayıt da silinir; bildirim anahtarı çıkış yapana ya da hesabını silene kadar (uygulama silinirse Apple'ın bildirimiyle otomatik olarak). Paylaşımlara (fotoğraf, profil fotoğrafı, yorum ve açıklama) ait trafik bilgileri (zaman, hesap kimliği, IP adresi; yazının içeriği değil) 5651 sayılı Kanun gereği 1 yıl saklanır ve en geç 13 ay sonra otomatik olarak silinir. Trafik bilgileri bu yasal yükümlülük nedeniyle hesabın silinmesinden sonra da bu süre boyunca saklanır.
+Saklama süreleri: tanıma güvenlik kayıtları 90 gün; uygulama içi bildirimler 90 gün; günlük kota sayaçları ve tanıma adayları 30 gün; şikâyet kayıtları, kart sorun bildirimleri, gizleme gerekçeleri ve itirazlar 1 yıl; denetim kararlarının kayıtları 13 ay; çökme ve hata raporları en çok 90 gün; kart düelloları ve haftalık lig kayıtları 1 yıl; yorumlar, beğeniler, kaydedilenler, yeniden paylaşımlar ve notları, takipler, davet kayıtları, biyografi ve kart açıklamaları (etiketleriyle) sen silene ya da hesabını silene kadar; kaydettiğin bir kart silinirse kayıt da silinir; bildirim anahtarı çıkış yapana ya da hesabını silene kadar (uygulama silinirse Apple'ın bildirimiyle otomatik olarak). Paylaşımlara (fotoğraf, profil fotoğrafı, yorum ve açıklama) ait trafik bilgileri (zaman, hesap kimliği, IP adresi; yazının içeriği değil) 5651 sayılı Kanun gereği 1 yıl saklanır ve en geç 13 ay sonra otomatik olarak silinir. Trafik bilgileri bu yasal yükümlülük nedeniyle hesabın silinmesinden sonra da bu süre boyunca saklanır; abonelik olay kayıtları 1 yıl (vergi ve muhasebe mevzuatının gerektirdiği kayıtlar ilgili kanuni süre boyunca).
 
 Yasal bir yükümlülük ya da devam eden bir uyuşmazlık gerektirirse ilgili kayıtlar yalnızca bu süre boyunca saklanabilir.
 
@@ -94,14 +106,14 @@ Veriler şifreli bağlantı (HTTPS) üzerinden iletilir; sunucuya erişim yetkil
 
 ## 10. Yaş sınırı
 
-Otokart 13 yaşından küçükler için değildir ve bu yaşın altındaki kişilerden bilerek veri toplanmaz. 18 yaşından küçük kullanıcılar uygulamayı ebeveyn ya da vasilerinin bilgisi dahilinde kullanmalıdır. 13 yaşından küçük bir kişinin hesap açtığını fark edersen [iletisim@otokart.info](mailto:iletisim@otokart.info) adresine bildir; hesap silinir.
+OtoKart 13 yaşından küçükler için değildir ve bu yaşın altındaki kişilerden bilerek veri toplanmaz. 18 yaşından küçük kullanıcılar uygulamayı ebeveyn ya da vasilerinin bilgisi dahilinde kullanmalıdır. 13 yaşından küçük bir kişinin hesap açtığını fark edersen [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com) adresine bildir; hesap silinir.
 
 ## 11. Hakların
 
 KVKK m. 11 uyarınca; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde ya da yurt dışında aktarıldığı üçüncü kişileri bilme, eksik ya da yanlış işlenmişse düzeltilmesini, şartları oluşmuşsa silinmesini ya da yok edilmesini ve bu işlemlerin aktarıldığı kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhine bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğrarsan zararının giderilmesini talep etme haklarına sahipsin.
 
-Başvurularını [iletisim@otokart.info](mailto:iletisim@otokart.info) adresine iletebilirsin. Başvurun, niteliğine göre en kısa sürede ve en geç 30 gün içinde ücretsiz olarak sonuçlandırılır. Başvurunun yanıtlanabilmesi için kimliğini doğrulamamız (örneğin uygulamadaki kullanıcı adını belirtmen) gerekebilir. Hesabını ve verilerini uygulama içinden de silebilirsin. Başvurun reddedilirse ya da yanıtı yetersiz bulursan Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsin.
+Başvurularını [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com) adresine iletebilirsin. Başvurun, niteliğine göre en kısa sürede ve en geç 30 gün içinde ücretsiz olarak sonuçlandırılır. Başvurunun yanıtlanabilmesi için kimliğini doğrulamamız (örneğin uygulamadaki kullanıcı adını belirtmen) gerekebilir. Hesabını ve verilerini uygulama içinden de silebilirsin. Başvurun reddedilirse ya da yanıtı yetersiz bulursan Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsin.
 
 ## 12. Değişiklikler
 
-Bu metin uygulamaya yeni özellikler eklendikçe güncellenir. Esaslı değişiklikler uygulama içinde duyurulur ve gerektiğinde yeniden onayın istenir. Son güncelleme: 22.11.2026.
+Bu metin uygulamaya yeni özellikler eklendikçe güncellenir. Esaslı değişiklikler uygulama içinde duyurulur ve gerektiğinde yeniden onayın istenir. Son güncelleme: 30.11.2026.
