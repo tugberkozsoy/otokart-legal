@@ -6,7 +6,7 @@ permalink: /rules-tr/
 
 # OtoKart — Topluluk Kuralları
 
-**Son güncelleme:** 30.11.2026
+**Son güncelleme:** 02.12.2026
 
 🇬🇧 English: [/otokart-legal/rules-en/](/otokart-legal/rules-en/)
 
@@ -32,7 +32,7 @@ Başkalarının kişisel bilgileri (plaka, yüz, telefon numarası, adres); rekl
 
 Yorumlar, kart açıklamaları ve profil biyografileri herkese açıktır ve yayınlanmadan önce otomatik olarak denetlenir. Biyografinde, kart açıklamalarında ve yorumlarda kendi sosyal medya hesabını (Instagram, TikTok, YouTube, VSCO gibi) paylaşabilirsin. Telefon, e-posta, adres, okul adı, yaş gibi seni ya da başkasını tanıtan bilgiler ve başkasının hesabı paylaşılamaz. Arabalar hakkında görüş, eleştiri ve şaka serbesttir; kişilere hakaret, alay, taciz, tehdit ve ısrarlı rahatsız etme yasaktır.
 
-Reklam, satış, sosyal medya profilleri dışındaki bağlantılar (site, mağaza, grup ya da kanal daveti), başkalarının kartlarına yorum olarak kendi hesabının reklamını yapmak ve 'takip edene takip', toplu beğeni gibi etkileşim spam'i yasaktır. Davet kodunu yorumlarda ve kart açıklamalarında yaymak ya da sahte hesaplarla davet sayısını şişirmek de yasaktır; bu durumda davet rozetleri geri alınabilir. Sahte ya da ikinci hesaplarla düello kazanmak veya lig puanı şişirmek de yasaktır; bu durumda rozetler ve lig kademesi geri alınabilir, hesap askıya alınabilir.
+Reklam, satış, sosyal medya profilleri dışındaki bağlantılar (site, mağaza, grup ya da kanal daveti), başkalarının kartlarına yorum olarak kendi hesabının reklamını yapmak ve 'takip edene takip', toplu beğeni gibi etkileşim spam'i yasaktır. Davet kodunu yorumlarda ve kart açıklamalarında yaymak ya da sahte hesaplarla davet sayısını şişirmek de yasaktır; bu durumda davet rozetleri geri alınabilir. Sahte ya da ikinci hesaplarla düello kazanmak veya lig puanı şişirmek de yasaktır; bu durumda rozetler, düello kupaları ve lig kademesi geri alınabilir, hesap askıya alınabilir.
 
 Açıklamaya en çok 5 #etiket eklenebilir; etiketler aramada herkese görünür ve aynı kurallara tabidir. Bir kişiyi hedef alan, kişisel bilgi taşıyan, yanıltıcı ya da alakasız (yalnızca öne çıkmak için) etiket kullanılamaz; kurallara aykırı etiketler kapatılır.
 
@@ -58,4 +58,4 @@ Paylaştığın fotoğrafların hakları sende kalır. Paylaşarak OtoKart'a bu 
 
 OtoKart'ı kullanmak için en az 13 yaşında olmalısın.
 
-Soruların ve bildirimlerin için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 30.11.2026.
+Soruların ve bildirimlerin için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 02.12.2026.

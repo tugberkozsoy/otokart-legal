@@ -6,7 +6,7 @@ permalink: /terms-tr/
 
 # OtoKart — Kullanım Koşulları
 
-**Son güncelleme:** 30.11.2026
+**Son güncelleme:** 02.12.2026
 
 🇬🇧 English: [/otokart-legal/terms-en/](/otokart-legal/terms-en/)
 
@@ -20,7 +20,7 @@ Bu koşullar, Apple'ın App Store için standart son kullanıcı lisans sözleş
 
 ## 2. Hizmet
 
-OtoKart, sokakta gördüğün araçları fotoğraflayıp koleksiyon kartına dönüştürdüğün ve diğer kullanıcılarla karşılaştırdığın ücretsiz bir oyundur; isteğe bağlı OtoKart Plus aboneliği ek haklar sunar. Uygulamanın özellikleri zaman içinde değiştirilebilir, geliştirilebilir, geçici olarak durdurulabilir ya da sona erdirilebilir.
+OtoKart, sokakta gördüğün araçları fotoğraflayıp koleksiyon kartına dönüştürdüğün ve diğer kullanıcılarla karşılaştırdığın, ücretsiz indirilip oynanabilen bir oyundur; isteğe bağlı OtoKart Plus aboneliği ek haklar sunar. Uygulamanın özellikleri zaman içinde değiştirilebilir, geliştirilebilir, geçici olarak durdurulabilir ya da sona erdirilebilir.
 
 OtoKart bir eğlence uygulamasıdır; ekspertiz, araç alım satımı, değerleme, sigorta ya da resmî kayıt hizmeti değildir.
 
@@ -56,7 +56,7 @@ Uygulamada geçen araç marka ve model adları ile ticari markalar sahiplerine a
 
 ## 8. Oyun öğeleri
 
-Puanlar, rozetler, rütbeler, sıralamalar ve 'OtoKart'ta ilk' kayıtları yalnızca oyun içindir; parasal değerleri yoktur, satılamaz, devredilemez ve paraya çevrilemez. Oyun dengesi için puanlama kuralları değiştirilebilir; hile, otomatik araç kullanımı ya da sistemi kötüye kullanma tespit edilirse ilgili kartlar, puanlar ve kayıtlar silinebilir.
+Puanlar, rozetler, rütbeler, sıralamalar, lig kademeleri, düello kupaları, seri kalkanları ve 'OtoKart'ta ilk' kayıtları yalnızca oyun içindir; parasal değerleri yoktur, satılamaz, devredilemez ve paraya çevrilemez. Oyun dengesi için puanlama kuralları değiştirilebilir; hile, otomatik araç kullanımı ya da sistemi kötüye kullanma tespit edilirse ilgili kartlar, puanlar ve kayıtlar silinebilir.
 
 ## 9. OtoKart Plus aboneliği
 
@@ -68,7 +68,7 @@ Abonelik, dönem bitmeden en az 24 saat önce iptal edilmezse aynı süre ve gü
 
 Plus hakları: günlük daha fazla tanıma hakkı, özel sürümlerin anında doğrulanması, Plus görünümü (parlak kartlar, Plus rozeti, daha geniş vitrin), koleksiyon araçları ve her ay bir seri kalkanı. Haklar ve günlük sınırlar, adil kullanım ve hizmetin sürdürülebilirliği için önceden duyurularak değiştirilebilir; bir değişiklik içinde bulunulan ücretli dönemi aleyhine etkilemez.
 
-Plus, ligde, düellolarda ve puan hesabında üstünlük sağlamaz. Hediye Plus (örneğin davet ödülü) belirtilen süre sonunda kendiliğinden biter ve paraya çevrilemez.
+Bir kart, sahibinin Plus üyesi olup olmamasından bağımsız olarak herkese aynı puanı kazandırır; düellolarda ve antrenman maçlarında Plus'a özel bir avantaj yoktur. Plus üyeleri günde daha fazla araç tanıtabildiği için gün içinde daha çok kart ekleyebilir; bu kartların puanı toplam ve lig puanına da yansır. Hediye Plus (örneğin davet ödülü) belirtilen süre sonunda kendiliğinden biter ve paraya çevrilemez.
 
 Hediye kodları: OtoKart tarafından verilen bir hediye Plus kodu Ayarlar > Kod kullan bölümünden bir kez kullanılabilir. Kodun süresi, kullanım sayısı ve sağladığı gün sayısı kodla birlikte belirtilir; kodlar satılamaz, devredilemez ve paraya çevrilemez. Tahminle kod bulmaya yönelik denemeler sınırlandırılır.
 
@@ -84,7 +84,7 @@ Bu koşulları ya da Topluluk Kuralları'nı ihlal edersen içeriklerin kaldır�
 
 ## 12. Garanti ve sorumluluk
 
-OtoKart ücretsiz olarak ve 'olduğu gibi' sunulur. Uygulamanın kesintisiz, hatasız ya da her cihazda çalışacağı garanti edilmez. Telefonunda saklanan kartlar ve fotoğraflar, uygulama silinirse ya da cihaz değişirse kaybolabilir.
+OtoKart'ın ücretsiz bölümü 'olduğu gibi' sunulur. OtoKart Plus aboneliğinde, satın alma ekranında ve bu koşullarda belirtilen Plus hakları abonelik süresince sunulur; ayıplı hizmet hâlinde 6502 sayılı Tüketicinin Korunması Hakkında Kanun'dan doğan hakların saklıdır. Uygulamanın kesintisiz, hatasız ya da her cihazda çalışacağı garanti edilmez. Telefonunda saklanan kartlar ve fotoğraflar, uygulama silinirse ya da cihaz değişirse kaybolabilir.
 
 Yürürlükteki mevzuatın izin verdiği azami ölçüde; geliştirici, uygulamanın kullanımından ya da kullanılamamasından, diğer kullanıcıların içerik ve davranışlarından, veri kaybından veya fotoğraf çekerken yaşanan olaylardan doğan dolaylı ya da doğrudan zararlardan sorumlu değildir. Kast ve ağır ihmal hâlleri ile kanunen sınırlandırılamayan sorumluluklar bu sınırlamanın dışındadır. Tüketici olarak yasal hakların saklıdır.
 
@@ -98,4 +98,4 @@ Bu koşullar güncellenebilir; esaslı değişiklikler uygulama içinde duyurulu
 
 Bu koşullara Türkiye Cumhuriyeti hukuku uygulanır. Tüketici uyuşmazlıklarında yasal sınırlar dahilinde tüketici hakem heyetleri ve tüketici mahkemeleri yetkilidir.
 
-Soruların için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 30.11.2026.
+Soruların için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 02.12.2026.

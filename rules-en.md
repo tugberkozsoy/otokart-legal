@@ -6,7 +6,7 @@ permalink: /rules-en/
 
 # OtoKart — Community Rules
 
-**Last updated:** 30.11.2026
+**Last updated:** 02.12.2026
 
 *This is a translation. In case of any discrepancy, the Turkish version prevails.*
 
@@ -34,7 +34,7 @@ Other people's personal information (plates, faces, phone numbers, addresses); a
 
 Comments, card captions and profile bios are public and checked automatically before publication. You may share your own social media accounts (such as Instagram, TikTok, YouTube or VSCO) in your bio, captions and comments. Phone numbers, email addresses, home addresses, school names, age and other details that identify you or someone else, and other people's accounts, may not be shared. Opinions, criticism and jokes about cars are welcome; insulting, mocking, harassing, threatening or persistently bothering people is prohibited.
 
-Advertising, selling, links other than social media profiles (websites, shops, group or channel invites), promoting your own account in comments on other people's cards, and engagement spam such as 'follow for follow' or mass liking are prohibited. Spreading your invite code in comments and captions, or inflating invites with fake accounts, is also prohibited; invite badges may be revoked. Winning duels or inflating league points with fake or secondary accounts is also prohibited; badges and league tier may be revoked and the account may be suspended.
+Advertising, selling, links other than social media profiles (websites, shops, group or channel invites), promoting your own account in comments on other people's cards, and engagement spam such as 'follow for follow' or mass liking are prohibited. Spreading your invite code in comments and captions, or inflating invites with fake accounts, is also prohibited; invite badges may be revoked. Winning duels or inflating league points with fake or secondary accounts is also prohibited; badges, duel trophies and league tier may be revoked and the account may be suspended.
 
 A caption can have up to 5 #hashtags; hashtags are visible to everyone in search and follow the same rules. Hashtags that target a person, carry personal information, or are misleading or irrelevant (used only to stand out) are not allowed; hashtags that break the rules are disabled.
 
@@ -60,4 +60,4 @@ You retain the rights to the photos you share. By sharing, you allow OtoKart to 
 
 You must be at least 13 years old to use OtoKart.
 
-Questions and reports: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 30.11.2026.
+Questions and reports: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 02.12.2026.

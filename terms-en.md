@@ -6,7 +6,7 @@ permalink: /terms-en/
 
 # OtoKart — Terms of Use
 
-**Last updated:** 30.11.2026
+**Last updated:** 02.12.2026
 
 *This is a translation. In case of any discrepancy, the Turkish version prevails.*
 
@@ -22,7 +22,7 @@ These terms apply in addition to Apple's Standard End User License Agreement for
 
 ## 2. The service
 
-OtoKart is a free game in which you photograph vehicles you see on the street, turn them into collectible cards and compare with other users. The optional OtoKart Plus subscription offers extra benefits. Features may be changed, improved, temporarily suspended or discontinued over time.
+OtoKart is a free-to-download, free-to-play game in which you photograph vehicles you see on the street, turn them into collectible cards and compare with other users. The optional OtoKart Plus subscription offers extra benefits. Features may be changed, improved, temporarily suspended or discontinued over time.
 
 OtoKart is an entertainment app; it is not a vehicle inspection, trading, valuation, insurance or official registry service.
 
@@ -58,7 +58,7 @@ Vehicle makes, model names and trademarks shown in the app belong to their owner
 
 ## 8. Game elements
 
-Points, badges, ranks, leaderboards and 'first on OtoKart' records exist only within the game; they have no monetary value and cannot be sold, transferred or exchanged for money. Scoring rules may change for game balance; if cheating, automation or abuse of the system is detected, the related cards, points and records may be deleted.
+Points, badges, ranks, leaderboards, league tiers, duel trophies, streak shields and 'first on OtoKart' records exist only within the game; they have no monetary value and cannot be sold, transferred or exchanged for money. Scoring rules may change for game balance; if cheating, automation or abuse of the system is detected, the related cards, points and records may be deleted.
 
 ## 9. OtoKart Plus subscription
 
@@ -70,7 +70,7 @@ The subscription renews for the same period at the current price unless cancelle
 
 Plus benefits: more recognitions per day, instant verification of special versions, the Plus look (shiny cards, Plus badge, larger showcase), collection tools and one streak shield per month. Benefits and daily limits may change with prior notice for fair use and the sustainability of the service; a change will not affect a paid period you are in to your detriment.
 
-Plus gives no advantage in the league, duels or scoring. Gift Plus (for example an invite reward) ends automatically at the stated time and cannot be exchanged for money.
+A card earns everyone the same points, whether or not its owner is a Plus member; Plus gives no special advantage in duels or practice matches. Because Plus members can recognize more vehicles per day, they can add more cards in a day, and those cards' points also count toward total and league points. Gift Plus (for example an invite reward) ends automatically at the stated time and cannot be exchanged for money.
 
 Gift codes: a gift Plus code issued by OtoKart can be used once in Settings > Redeem code. The code's validity, number of uses and number of days are stated with the code; codes cannot be sold, transferred or exchanged for money. Attempts to guess codes are limited.
 
@@ -86,7 +86,7 @@ If you violate these terms or the Community Rules, your content may be removed, 
 
 ## 12. Warranty and liability
 
-OtoKart is provided free of charge and 'as is'. It is not guaranteed to be uninterrupted, error-free or to work on every device. Cards and photos stored on your phone may be lost if the app is deleted or you change devices.
+The free part of OtoKart is provided 'as is'. With an OtoKart Plus subscription, the Plus benefits stated on the purchase screen and in these terms are provided for the subscription period; your rights under Consumer Protection Law No. 6502 in case of a defective service are reserved. OtoKart is not guaranteed to be uninterrupted, error-free or to work on every device. Cards and photos stored on your phone may be lost if the app is deleted or you change devices.
 
 To the maximum extent permitted by applicable law, the developer is not liable for direct or indirect damages arising from the use of or inability to use the app, the content or conduct of other users, data loss, or incidents occurring while taking photos. Cases of intent and gross negligence and liabilities that cannot be limited by law are excluded from this limitation. Your statutory rights as a consumer are reserved.
 
@@ -100,4 +100,4 @@ These terms may be updated; material changes are announced in the app and, where
 
 These terms are governed by the laws of the Republic of Türkiye. For consumer disputes, consumer arbitration committees and consumer courts have jurisdiction within statutory limits.
 
-Questions: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 30.11.2026.
+Questions: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 02.12.2026.

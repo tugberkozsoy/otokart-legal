@@ -6,7 +6,7 @@ permalink: /privacy-tr/
 
 # OtoKart — Gizlilik Politikası ve KVKK Aydınlatma Metni
 
-**Son güncelleme:** 30.11.2026
+**Son güncelleme:** 02.12.2026
 
 🇬🇧 English: [/otokart-legal/privacy-en/](/otokart-legal/privacy-en/)
 
@@ -34,11 +34,11 @@ Profil fotoğrafı: profil fotoğrafı eklersen fotoğraf, uygunsuz içerik dene
 
 Topluluk etkileşimleri: takip ettiğin ve seni takip eden kişiler, beğenilerin (seni takip edenler, beğendiğin bir kartın altında adını görebilir; beğeni sayısı yalnızca kartın sahibine görünür), kaydettiğin paylaşımlar (listeni yalnızca sen görürsün; kartın sahibine bildirilmez), yazdığın yorumlar ve kart açıklamaların (içindeki #etiketler dahil), yeniden paylaştığın kartlar ve paylaşırken eklediğin kısa notlar (kart sahibinin adıyla görünür ve ona bildirim gider; yalnızca fotoğrafı herkese açık kartlar paylaşılabilir, kart sahibi bunu kapatabilir), bu etkileşimlerden üretilen uygulama içi bildirimler, engellediğin kullanıcılar, yaptığın şikâyetler ve hakkındaki şikâyetler. Uygulamada kullanıcılar arası özel mesajlaşma yoktur; bütün etkileşimler herkese açık ve denetlenebilir alanlardadır. Davet: davet kodun, kodunla katılan kişi sayısı ve seni davet eden kişi. Bir kodu girdiğinde davet edeni takip etmeye başlarsın ve bu takip ona bildirim olarak gider.
 
-Rekabet: haftalık ligdeki kademen, grubun, haftalık lig puanın ve sıran; kart düellolarında seçtiğin kartlar (araç bilgileri ve tanıma sırasında sunucuda üretilen teknik değerler: güç, 0-100, azami hız, model yılı), rakibin, tur sonuçları ve kazanan. Düellolar yalnızca karşılıklı takipleştiğin kişilerle oynanır. Seri kalkanı, düello ödülleri ve rozetler telefonunda hesaplanır.
+Rekabet: haftalık ligdeki kademen, grubun, haftalık lig puanın ve sıran; kart düellolarında seçtiğin kartlar (araç bilgileri ve tanıma sırasında sunucuda üretilen teknik değerler: güç, 0-100, azami hız, model yılı), seçtiğin tur ölçütü, rakibin, davetin bir rövanş isteği olup olmadığı, tur sonuçları ve kazanan. Düellolar yalnızca karşılıklı takipleştiğin kişilerle oynanır. Antrenman maçında kartların, OtoKart'ın araç kataloğundan seçilen kartlarla oynayan bir bilgisayar rakibe (OtoBot) karşı yarışır; antrenman sonucu sunucuda saklanmaz. Kartlarının düello kupaları biten düellolarından hesaplanır ve yalnızca sana gösterilir. Seri kalkanı, düello ve antrenman ödülleri ve rozetler telefonunda hesaplanır.
 
 Çökme ve hata raporları: uygulama çökerse, donarsa ya da bir hata oluşursa ve Profil > Ayarlar > Çökme raporları açıksa (varsayılan açık), hatanın teknik kaydı (hata türü, ilgili kod satırları, uygulamanın son birkaç adımı), cihaz modeli, iOS ve uygulama sürümü, dil ve saat dilimi ile uygulamaya özel rastgele bir kurulum numarası gönderilir. Kullanıcı adın, hesap kimliğin, fotoğrafların, konumun ve IP adresin gönderilmez; ekran görüntüsü ya da ekran kaydı alınmaz. Raporlar yalnızca açılıştaki koşulları kabul ettikten sonra gönderilir.
 
-Anlık bildirimler: bildirim izni verdiysen ve topluluğa katıldıysan, Apple'ın bu uygulama ve cihaz için verdiği bildirim anahtarı; yalnızca seni ilgilendiren olayları (yeni takipçi, beğeni, yorum, düello daveti ve sonucu) telefonuna bildirmek için. Bildirim metninde yorumun içeriği yer almaz. Bildirim türlerini Profil > Ayarlar > Bildirimler bölümünden kapatabilirsin.
+Anlık bildirimler: bildirim izni verdiysen ve topluluğa katıldıysan, Apple'ın bu uygulama ve cihaz için verdiği bildirim anahtarı; yalnızca seni ilgilendiren olayları (yeni takipçi, beğeni, yorum, kartının yeniden paylaşılması, düello ya da rövanş daveti, düello sonucu ve içeriğinle ilgili denetim kararları) telefonuna bildirmek için. Bildirim metninde yorumun içeriği ve gizleme gerekçesi yer almaz. Bildirim türlerini Profil > Ayarlar > Bildirimler bölümünden kapatabilirsin.
 
 Kart sorun bildirimleri: bir kartındaki hatayı bildirdiğinde seçtiğin sorun türü, yazdığın açıklama ve önerin, kartın araç bilgileri (marka, model, nesil, sürüm, teknik değerler, nadirlik), tanımadaki adaylar ve uygulama sürümü. Fotoğrafın gönderilmez; kart herkese açık paylaşıldıysa yalnızca paylaşılan fotoğrafın bağlantı anahtarı eklenir. Bildirimleri yalnızca OtoKart ekibi okur ve yalnızca tanımayı ve araç bilgilerini düzeltmek için kullanılır.
 
@@ -54,7 +54,7 @@ Kartın çekildiği konum, garajındaki fotoğrafların orijinalleri, bildirim t
 
 ## 4. İşleme amaçları
 
-Fotoğraftaki aracı tanımak ve kartını oluşturmak; puan, sıralama, arkadaşlar, vitrin ve Keşfet gibi topluluk özelliklerini sunmak; hileyi, kötüye kullanımı ve uygunsuz içeriği önlemek; hesabının ve hizmetin güvenliğini sağlamak; şikâyetleri ve kart sorun bildirimlerini incelemek, tanımayı ve araç bilgilerini düzeltmek; yasal yükümlülükleri yerine getirmek; OtoKart Plus aboneliğini ve hediye Plus günlerini yönetmek, abonelere tanınan hakları (günlük spot sayısı, anında doğrulama, Plus görünümü) uygulamak.
+Fotoğraftaki aracı tanımak ve kartını oluşturmak; puan, sıralama, haftalık lig, kart düelloları, arkadaşlar, vitrin ve Keşfet gibi topluluk özelliklerini sunmak; hileyi, kötüye kullanımı ve uygunsuz içeriği önlemek; hesabının ve hizmetin güvenliğini sağlamak; şikâyetleri ve kart sorun bildirimlerini incelemek, tanımayı ve araç bilgilerini düzeltmek; yasal yükümlülükleri yerine getirmek; OtoKart Plus aboneliğini ve hediye Plus günlerini yönetmek, abonelere tanınan hakları (günlük spot sayısı, anında doğrulama, Plus görünümü) uygulamak.
 
 ## 5. Toplama yöntemi ve hukuki sebepler
 
@@ -86,7 +86,7 @@ RevenueCat, Inc.: App Store aboneliklerinin doğrulanması ve yönetimi. Yalnız
 
 Yurt dışına aktarım, KVKK m. 9'daki şartlara uygun olarak yapılır.
 
-Diğer kullanıcılar: kullanıcı adın, ilin, avatarın, biyografin, puanların, kartların (konum hariç), vitrinin, kart açıklamaların ve içindeki #etiketler (etiketler ve kartlarının marka/model bilgisi aramada da bulunur), yorumların ve fotoğraf ayarına göre paylaşılan fotoğrafların uygulamada görünür. Haftalık lig grubundaki kişiler kullanıcı adını, avatarını, ilini ve haftalık lig puanını; düello rakibin düello bittiğinde seçtiğin kartları ve sonucu görür. Günün aranan aracını bulduğunda kartın, fotoğraf ayarına göre, o günün bulanlar listesinde de görünür. Takipçi ve takip sayılarını, listelerini, kartlarının beğeni sayısını ve kaydettiğin paylaşımları yalnızca sen görürsün; OtoKart Plus üyesiysen kullanıcı adının yanında Plus rozeti.
+Diğer kullanıcılar: kullanıcı adın, ilin, avatarın, biyografin, puanların, kartların (konum hariç), vitrinin, kart açıklamaların ve içindeki #etiketler (etiketler ve kartlarının marka/model bilgisi aramada da bulunur), yorumların ve fotoğraf ayarına göre paylaşılan fotoğrafların uygulamada görünür. Haftalık lig grubundaki kişiler kullanıcı adını, avatarını, ilini ve haftalık lig puanını; düello ya da rövanş daveti gönderdiğin kişi davetini görür; rakibin düello bittiğinde seçtiğin kartları, tur ölçütünü ve sonucu görür. Günün aranan aracını bulduğunda kartın, fotoğraf ayarına göre, o günün bulanlar listesinde de görünür. Takipçi ve takip sayılarını, listelerini, kartlarının beğeni sayısını ve kaydettiğin paylaşımları yalnızca sen görürsün; OtoKart Plus üyesiysen kullanıcı adının yanında Plus rozeti.
 
 Yetkili kurum ve kuruluşlar: yasal bir zorunluluk olduğunda ve yalnızca gerektiği ölçüde.
 
@@ -116,4 +116,4 @@ Başvurularını [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com) adres
 
 ## 12. Değişiklikler
 
-Bu metin uygulamaya yeni özellikler eklendikçe güncellenir. Esaslı değişiklikler uygulama içinde duyurulur ve gerektiğinde yeniden onayın istenir. Son güncelleme: 30.11.2026.
+Bu metin uygulamaya yeni özellikler eklendikçe güncellenir. Esaslı değişiklikler uygulama içinde duyurulur ve gerektiğinde yeniden onayın istenir. Son güncelleme: 02.12.2026.

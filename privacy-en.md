@@ -6,7 +6,7 @@ permalink: /privacy-en/
 
 # OtoKart — Privacy Policy and KVKK Notice
 
-**Last updated:** 30.11.2026
+**Last updated:** 02.12.2026
 
 *This is a translation. In case of any discrepancy, the Turkish version prevails.*
 
@@ -36,11 +36,11 @@ Profile photo: if you add a profile photo, it is stored on the server and shown 
 
 Community interactions: the people you follow and who follow you, your likes (people who follow you may see your name under a card you liked; the like count is shown only to the card owner), the posts you save (only you can see your list; the card owner is not notified), the comments and card captions you write (including their #hashtags), the cards you repost and the short notes you add when reposting (shown with the card owner's name, and the owner is notified; only cards with public photos can be reposted, and the owner can turn this off), in-app notifications generated from these interactions, users you block, reports you make and reports about you. The app has no private messaging between users; all interactions take place in public, moderated areas. Invites: your invite code, how many people joined with it and who invited you. When you enter a code you start following the person who invited you, and they are notified of the follow.
 
-Competition: your weekly league tier, group, weekly league points and rank; in card duels, the cards you pick (vehicle details and the technical values generated on the server during recognition: power, 0-100, top speed, model year), your opponent, round results and the winner. Duels are only played with people you mutually follow. Streak shields, duel rewards and badges are calculated on your phone.
+Competition: your weekly league tier, group, weekly league points and rank; in card duels, the cards you pick (vehicle details and the technical values generated on the server during recognition: power, 0-100, top speed, model year), the round stat you choose, your opponent, whether the invitation is a rematch request, round results and the winner. Duels are only played with people you mutually follow. In a practice match your cards race a computer opponent (OtoBot) playing with cards chosen from OtoKart's vehicle catalog; practice results are not stored on the server. Your cards' duel trophies are calculated from your finished duels and shown only to you. Streak shields, duel and practice rewards and badges are calculated on your phone.
 
 Crash and error reports: if the app crashes, freezes or hits an error and Profile > Settings > Crash reports is on (it is on by default), the technical record of the error (error type, the relevant code lines, the app's last few steps), device model, iOS and app version, language and time zone, and a random number specific to this installation are sent. Your username, account identifier, photos, location and IP address are not sent; no screenshots or screen recordings are taken. Reports are only sent after you accept the terms at first launch.
 
-Push notifications: if you allowed notifications and joined the community, the notification token Apple issues for this app and device, used only to notify your phone about events concerning you (new followers, likes, comments, duel invitations and results). Notifications do not include the text of comments. You can turn notification types off under Profile > Settings > Notifications.
+Push notifications: if you allowed notifications and joined the community, the notification token Apple issues for this app and device, used only to notify your phone about events concerning you (new followers, likes, comments, reposts of your cards, duel or rematch invitations, duel results and moderation decisions about your content). Notifications do not include the text of comments or the reason for hiding content. You can turn notification types off under Profile > Settings > Notifications.
 
 Card issue reports: when you report a mistake on one of your cards, the issue type you choose, the description and correction you write, the card's vehicle details (make, model, generation, version, specifications, rarity), the recognition candidates and the app version. Your photo is not sent; if the card was shared publicly, only the shared photo's link key is included. Reports are read only by the OtoKart team and used only to correct recognition and vehicle details.
 
@@ -56,7 +56,7 @@ The location where a card was captured, the original photos in your garage, your
 
 ## 4. Purposes
 
-Recognizing the vehicle in a photo and creating its card; providing community features such as points, leaderboards, friends, showcase and Discover; preventing cheating, abuse and inappropriate content; keeping your account and the service secure; reviewing reports and card issue reports, and correcting recognition and vehicle details; meeting legal obligations; managing OtoKart Plus subscriptions and gift Plus days, and applying subscriber benefits (daily spots, instant verification, Plus look).
+Recognizing the vehicle in a photo and creating its card; providing community features such as points, leaderboards, the weekly league, card duels, friends, showcase and Discover; preventing cheating, abuse and inappropriate content; keeping your account and the service secure; reviewing reports and card issue reports, and correcting recognition and vehicle details; meeting legal obligations; managing OtoKart Plus subscriptions and gift Plus days, and applying subscriber benefits (daily spots, instant verification, Plus look).
 
 ## 5. Collection method and legal bases
 
@@ -88,7 +88,7 @@ RevenueCat, Inc.: verification and management of App Store subscriptions. Only y
 
 Transfers abroad are made in accordance with the conditions of KVKK Art. 9.
 
-Other users: your username, province, avatar, bio, points, cards (excluding location), showcase, card captions and their #hashtags (hashtags and your cards' make/model are also searchable), comments and, according to your photo setting, your shared photos are visible in the app. People in your weekly league group see your username, avatar, province and weekly league points; your duel opponent sees the cards you picked and the result once the duel ends. When you find the car of the day, your card also appears in that day's finders list, according to your photo setting. Only you can see your follower and following counts and lists, the like counts on your cards and the posts you save; if you are an OtoKart Plus member, a Plus badge next to your username.
+Other users: your username, province, avatar, bio, points, cards (excluding location), showcase, card captions and their #hashtags (hashtags and your cards' make/model are also searchable), comments and, according to your photo setting, your shared photos are visible in the app. People in your weekly league group see your username, avatar, province and weekly league points; the person you send a duel or rematch invitation to sees the invitation; your opponent sees the cards you picked, your round stat and the result once the duel ends. When you find the car of the day, your card also appears in that day's finders list, according to your photo setting. Only you can see your follower and following counts and lists, the like counts on your cards and the posts you save; if you are an OtoKart Plus member, a Plus badge next to your username.
 
 Competent authorities: only when legally required and only to the extent necessary.
 
@@ -118,4 +118,4 @@ You can send requests to [otokartdestek@gmail.com](mailto:otokartdestek@gmail.co
 
 ## 12. Changes
 
-This document is updated as new features are added. Material changes are announced in the app and, where necessary, your consent is requested again. Last updated: 30.11.2026.
+This document is updated as new features are added. Material changes are announced in the app and, where necessary, your consent is requested again. Last updated: 02.12.2026.
