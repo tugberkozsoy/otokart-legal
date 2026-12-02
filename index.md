@@ -20,6 +20,15 @@ title: OtoKart — Yasal Belgeler / Legal
 - 🇹🇷 Türkçe: [Topluluk Kuralları](/otokart-legal/rules-tr/)
 - 🇬🇧 English: [Community Rules](/otokart-legal/rules-en/)
 
+## Yurt Dışına Aktarım Açık Rıza Metni / Explicit Consent for Transfers Abroad
+
+- 🇹🇷 Türkçe: [Yurt Dışına Aktarım Açık Rıza Metni](/otokart-legal/transfer-tr/)
+- 🇬🇧 English: [Explicit Consent for Transfers Abroad](/otokart-legal/transfer-en/)
+
+## Fotoğraf kaynakları / Photo credits
+
+- [Mağaza görsellerindeki fotoğraflar / Photos in store images](/otokart-legal/credits/)
+
 ## İletişim / Contact
 
 📧 [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com)

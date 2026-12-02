@@ -56,6 +56,6 @@ Paylaştığın fotoğrafların hakları sende kalır. Paylaşarak OtoKart'a bu 
 
 ## 8. Yaş ve iletişim
 
-OtoKart'ı kullanmak için en az 13 yaşında olmalısın.
+OtoKart'ı kullanmak için en az 13 yaşında olmalısın; 18 yaşından küçüksen velinin bilgisi ve onayı gerekir.
 
 Soruların ve bildirimlerin için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 02.12.2026.
