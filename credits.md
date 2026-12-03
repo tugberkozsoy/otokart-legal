@@ -1,6 +1,7 @@
 ---
 layout: default
 title: OtoKart — Fotoğraf kaynakları / Photo credits
+permalink: /credits/
 ---
 
 # Fotoğraf kaynakları / Photo credits
