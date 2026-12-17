@@ -6,7 +6,7 @@ permalink: /rules-en/
 
 # OtoKart — Community Rules
 
-**Last updated:** 02.12.2026
+**Last updated:** 13.12.2026
 
 *This is a translation. In case of any discrepancy, the Turkish version prevails.*
 
@@ -60,4 +60,4 @@ You retain the rights to the photos you share. By sharing, you allow OtoKart to 
 
 You must be at least 13 years old to use OtoKart; if you are under 18, you need the knowledge and consent of a parent or guardian.
 
-Questions and reports: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 02.12.2026.
+Questions and reports: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 13.12.2026.

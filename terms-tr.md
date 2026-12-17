@@ -6,7 +6,7 @@ permalink: /terms-tr/
 
 # OtoKart — Kullanım Koşulları
 
-**Son güncelleme:** 02.12.2026
+**Son güncelleme:** 13.12.2026
 
 🇬🇧 English: [/otokart-legal/terms-en/](/otokart-legal/terms-en/)
 
@@ -39,6 +39,8 @@ Topluluk özellikleri için Apple ile giriş yaparsın. Hesabın kişiseldir; ba
 Paylaştığın fotoğraflardan, yorumlardan, kart açıklamalarından, kullanıcı adından ve diğer içeriklerden sen sorumlusun. Yalnızca kendi çektiğin ve paylaşma hakkına sahip olduğun içerikleri paylaşabilirsin. Yorumlar, açıklamalar ve yeniden paylaşım notları herkese açıktır.
 
 İçeriklerinin hakları sende kalır. Paylaşarak OtoKart'a bu içerikleri uygulama içinde, fotoğraf ayarına göre diğer kullanıcılara göstermek, bu amaçla saklamak, boyutlandırmak ve teknik olarak işlemek için dünya çapında, ücretsiz, münhasır olmayan bir izin verirsin. Bu izin, içeriği sildiğinde, paylaşımı kapattığında ya da hesabını sildiğinde sona erer.
+
+İlk kartın Keşfet'te paylaşıldığında sorulan soruya "Olur" dersen ya da Profil > Ayarlar > Gizlilik > Kartlarım tanıtımda paylaşılabilir bölümünden izin verirsen, Keşfet'te herkese açık paylaştığın kartlarını (fotoğraf, araç bilgisi, kullanıcı adın ve ilin) OtoKart'ın Instagram gibi sosyal medya hesaplarında ve tanıtımlarında, kullanıcı adınla birlikte ücretsiz olarak paylaşabiliriz. Bu izin isteğe bağlıdır; vermemen uygulamayı kullanmanı etkilemez. İzni istediğin an aynı yerden kapatabilirsin: kapattıktan sonra yeni paylaşım yapılmaz, daha önce yapılmış paylaşımlar 7 gün içinde kaldırılır. Gerçek adın, iletişim bilgilerin ve kartın konumu hiçbir zaman paylaşılmaz.
 
 OtoKart, kurallara ya da hukuka aykırı olduğunu değerlendirdiği içerikleri önceden bildirimde bulunmadan kaldırabilir. Otomatik denetim ve bulanıklaştırma elden geldiğince dikkatle yapılır, ancak her durumda hatasız çalışacağı garanti edilemez; paylaşmadan önce fotoğrafını kontrol etmek senin sorumluluğundadır.
 
@@ -98,4 +100,4 @@ Bu koşullar güncellenebilir; esaslı değişiklikler uygulama içinde duyurulu
 
 Bu koşullara Türkiye Cumhuriyeti hukuku uygulanır. Tüketici uyuşmazlıklarında yasal sınırlar dahilinde tüketici hakem heyetleri ve tüketici mahkemeleri yetkilidir.
 
-Soruların için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 02.12.2026.
+Soruların için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 13.12.2026.

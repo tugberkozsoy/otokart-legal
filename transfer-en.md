@@ -6,7 +6,7 @@ permalink: /transfer-en/
 
 # OtoKart — Explicit Consent for Transfers Abroad
 
-**Last updated:** 02.12.2026
+**Last updated:** 13.12.2026
 
 *This is a translation. In case of any discrepancy, the Turkish version prevails.*
 
@@ -16,7 +16,7 @@ permalink: /transfer-en/
 
 ## 1. What you consent to
 
-Under Art. 9 of the Turkish Personal Data Protection Law No. 6698 (KVKK), you consent to the transfer of the personal data listed below to service providers abroad so that OtoKart can provide car recognition, content moderation, community, sign-in, notification and subscription services. This consent is separate from accepting the Terms of Use and is requested with a separate box.
+Under Art. 9 of the Turkish Personal Data Protection Law No. 6698 (KVKK), you consent to the transfer of the personal data listed below to service providers abroad so that OtoKart can provide car recognition, content moderation, community, sign-in, notification and subscription services. This consent is requested with the box on the welcome screen; this text is presented separately from the Terms of Use and you can withdraw your consent independently of the terms at any time.
 
 Because these services run on servers abroad, OtoKart's recognition and community features cannot work without this consent.
 
@@ -46,4 +46,4 @@ If you are under 18, you give this consent with the knowledge and consent of you
 
 ## 5. Data controller
 
-Data controller: Mehmet Tuğberk Özsoy. Contact: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 02.12.2026.
+Data controller: Mehmet Tuğberk Özsoy. Contact: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 13.12.2026.

@@ -6,7 +6,7 @@ permalink: /privacy-en/
 
 # OtoKart — Privacy Policy and KVKK Notice
 
-**Last updated:** 02.12.2026
+**Last updated:** 13.12.2026
 
 *This is a translation. In case of any discrepancy, the Turkish version prevails.*
 
@@ -38,7 +38,7 @@ Community interactions: the people you follow and who follow you, your likes (pe
 
 Competition: your weekly league tier, group, weekly league points and rank; in card duels, the cards you pick (vehicle details and the technical values generated on the server during recognition: power, 0-100, top speed, model year), the round stat you choose, your opponent, whether the invitation is a rematch request, round results and the winner. Duels are only played with people you mutually follow. In a practice match your cards race a computer opponent (OtoBot) playing with cards chosen from OtoKart's vehicle catalog; practice results are not stored on the server. Your cards' duel trophies are calculated from your finished duels and shown only to you. Streak shields, duel and practice rewards and badges are calculated on your phone.
 
-Crash and error reports: if the app crashes, freezes or hits an error and you have given explicit consent to crash reports (the optional box on the welcome screen or Profile > Settings > Crash reports; off by default), the technical record of the error (error type, the relevant code lines, the app's last few steps), device model, iOS and app version, language and time zone, and a random number specific to this installation are sent. Your username, account identifier, photos, location and IP address are not sent; no screenshots or screen recordings are taken. If you do not consent, no reports are sent.
+Crash and error reports: if the app crashes, freezes or hits an error and you have given explicit consent to crash reports (Profile > Settings > Privacy > Crash reports; off by default), the technical record of the error (error type, the relevant code lines, the app's last few steps), device model, iOS and app version, language and time zone, and a random number specific to this installation are sent. Your username, account identifier, photos, location and IP address are not sent; no screenshots or screen recordings are taken. If you do not consent, no reports are sent.
 
 Push notifications: if you allowed notifications and joined the community, the notification token Apple issues for this app and device, used only to notify your phone about events concerning you (new followers, likes, comments, reposts of your cards, duel or rematch invitations, duel results and moderation decisions about your content). Notifications do not include the text of comments or the reason for hiding content. You can turn notification types off under Profile > Settings > Notifications.
 
@@ -56,15 +56,17 @@ The location where a card was captured, the original photos in your garage, your
 
 ## 4. Purposes
 
-Recognizing the vehicle in a photo and creating its card; providing community features such as points, leaderboards, the weekly league, card duels, friends, showcase and Discover; preventing cheating, abuse and inappropriate content; keeping your account and the service secure; reviewing reports and card issue reports, and correcting recognition and vehicle details; meeting legal obligations; managing OtoKart Plus subscriptions and gift Plus days, and applying subscriber benefits (daily spots, instant verification, Plus look).
+Recognizing the vehicle in a photo and creating its card; providing community features such as points, leaderboards, the weekly league, card duels, friends, showcase and Discover; preventing cheating, abuse and inappropriate content; keeping your account and the service secure; reviewing reports and card issue reports, and correcting recognition and vehicle details; meeting legal obligations; managing OtoKart Plus subscriptions and gift Plus days, and applying subscriber benefits (daily spots, instant verification, Plus look). If you allowed it, to feature your public cards on OtoKart's social media accounts for promotion.
 
 ## 5. Collection method and legal bases
 
 Data is collected electronically and automatically from the information you enter and the photos you take while using the app.
 
-Data is processed under KVKK Art. 5/2-c to provide the app (formation and performance of a contract), Art. 5/2-f for security and preventing cheating and abuse (legitimate interest), Art. 5/2-ç to comply with legal obligations (including retention of traffic information under Law No. 5651), and Art. 5/2-e to establish, exercise or defend a right. Crash and error reports are processed only with your explicit consent (Art. 5/1); consent is requested with a separate, optional box on the welcome screen and can be withdrawn at any time under Profile > Settings > Crash reports. Transfers abroad are additionally based on your explicit consent (see Who we share data with).
+Data is processed under KVKK Art. 5/2-c to provide the app (formation and performance of a contract), Art. 5/2-f for security and preventing cheating and abuse (legitimate interest), Art. 5/2-ç to comply with legal obligations (including retention of traffic information under Law No. 5651), and Art. 5/2-e to establish, exercise or defend a right. Crash and error reports are processed only with your explicit consent (Art. 5/1); consent is optional, is given under Profile > Settings > Privacy > Crash reports and can be withdrawn at any time. Transfers abroad are additionally based on your explicit consent (see Who we share data with).
 
-Photo sharing and profile photos are your choice: you can turn photo sharing off at any time under Profile > Settings > Who can see my photos, and remove your profile photo.
+Photo sharing and profile photos are your choice: you can turn photo sharing off at any time under Profile > Settings > Privacy > Who can see my photos, and remove your profile photo.
+
+Featuring your public cards (photo, vehicle details, username and province) on OtoKart's social media accounts relies only on your explicit consent, given separately and optionally: you are asked once when your first card is shared publicly in Discover, and you can also give it under Profile > Settings > Privacy > My cards can be featured (KVKK Art. 5/1; Art. 9 for transfer abroad). You can withdraw it at any time under Profile > Settings > Privacy > My cards can be featured; after that no new posts are made and earlier posts are removed within 7 days.
 
 Sharing a card image or story image in other apps such as Instagram or WhatsApp is your choice: the image is sent to the app you pick in the share menu and is subject to that app's terms. The story image contains your card, username and invite code; it contains no location or city.
 
@@ -85,6 +87,8 @@ Apple: Sign in with Apple and delivery of push notifications (Apple Push Notific
 Sentry (Functional Software, Inc.): collecting crash and error reports (only if you separately consented). Data is stored in the European Union (Germany); the provider is based in the United States.
 
 RevenueCat, Inc.: verification and management of App Store subscriptions. Only your OtoKart user identifier and subscription transaction details are processed; the provider is based in the USA.
+
+Meta Platforms (Instagram): only if you separately consented to being featured, a public card we select (photo, vehicle details, your username and province) is published publicly on OtoKart's account. Meta is based in the US and Ireland; this counts as a transfer abroad and relies on that separate explicit consent.
 
 Transfers abroad are made under KVKK Art. 9 on the basis of your explicit consent, requested on the welcome screen separately from the terms (Explicit Consent for Transfers Abroad); this consent is obtained in addition to safeguards such as the standard contracts published by the Board. You can withdraw it at any time under Profile > Settings > Consent to transfers abroad; if you do, recognition and community features stop and the cards on your phone remain.
 
@@ -118,4 +122,4 @@ You can send requests to [otokartdestek@gmail.com](mailto:otokartdestek@gmail.co
 
 ## 12. Changes
 
-This document is updated as new features are added. Material changes are announced in the app and, where necessary, your consent is requested again. Last updated: 02.12.2026.
+This document is updated as new features are added. Material changes are announced in the app and, where necessary, your consent is requested again. Last updated: 13.12.2026.

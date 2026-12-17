@@ -20,3 +20,4 @@ The car photos in OtoKart's App Store images are from Wikimedia Commons. They we
 | Audi R8 | Matti Blume | [CC BY 2.0 de](https://creativecommons.org/licenses/by/2.0/de/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_Audi_R8_fl.jpg) |
 | Porsche 718 Boxster GTS 4.0 | Alexander Migl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_718_Boxster_GTS_4.0_1X7A0320.jpg) |
 | Porsche 911 | Matti Blume | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg) |
+| Bugatti Type 57 Atalante | Palauenc05 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bugatti_Type_57_Atalante_1937.jpg) |

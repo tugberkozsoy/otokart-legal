@@ -6,7 +6,7 @@ permalink: /terms-en/
 
 # OtoKart — Terms of Use
 
-**Last updated:** 02.12.2026
+**Last updated:** 13.12.2026
 
 *This is a translation. In case of any discrepancy, the Turkish version prevails.*
 
@@ -41,6 +41,8 @@ You sign in with Apple for community features. Your account is personal; you may
 You are responsible for the photos, comments, card captions, username and other content you share. You may share only content you captured yourself and have the right to share. Comments, captions and repost notes are public.
 
 You retain the rights to your content. By sharing, you grant OtoKart a worldwide, royalty-free, non-exclusive permission to display it to other users in the app according to your photo setting, and to store, resize and technically process it for that purpose. This permission ends when you delete the content, turn sharing off or delete your account.
+
+If you answer "Sure" when asked after your first card is shared in Discover, or allow it under Profile > Settings > Privacy > My cards can be featured, we may share your cards that are public in Discover (photo, vehicle details, your username and province) on OtoKart's social media accounts such as Instagram and in our promotion, with your username, free of charge. This permission is optional; not giving it does not affect your use of the app. You can turn it off at any time in the same place: after that no new posts are made, and earlier posts are removed within 7 days. Your real name, contact details and the card's location are never shared.
 
 OtoKart may remove content it considers to violate the rules or the law without prior notice. Automated checks and blurring are performed with care but cannot be guaranteed to work without error in every case; checking your photo before sharing is your responsibility.
 
@@ -100,4 +102,4 @@ These terms may be updated; material changes are announced in the app and, where
 
 These terms are governed by the laws of the Republic of Türkiye. For consumer disputes, consumer arbitration committees and consumer courts have jurisdiction within statutory limits.
 
-Questions: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 02.12.2026.
+Questions: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 13.12.2026.

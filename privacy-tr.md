@@ -6,7 +6,7 @@ permalink: /privacy-tr/
 
 # OtoKart — Gizlilik Politikası ve KVKK Aydınlatma Metni
 
-**Son güncelleme:** 02.12.2026
+**Son güncelleme:** 13.12.2026
 
 🇬🇧 English: [/otokart-legal/privacy-en/](/otokart-legal/privacy-en/)
 
@@ -36,7 +36,7 @@ Topluluk etkileşimleri: takip ettiğin ve seni takip eden kişiler, beğenileri
 
 Rekabet: haftalık ligdeki kademen, grubun, haftalık lig puanın ve sıran; kart düellolarında seçtiğin kartlar (araç bilgileri ve tanıma sırasında sunucuda üretilen teknik değerler: güç, 0-100, azami hız, model yılı), seçtiğin tur ölçütü, rakibin, davetin bir rövanş isteği olup olmadığı, tur sonuçları ve kazanan. Düellolar yalnızca karşılıklı takipleştiğin kişilerle oynanır. Antrenman maçında kartların, OtoKart'ın araç kataloğundan seçilen kartlarla oynayan bir bilgisayar rakibe (OtoBot) karşı yarışır; antrenman sonucu sunucuda saklanmaz. Kartlarının düello kupaları biten düellolarından hesaplanır ve yalnızca sana gösterilir. Seri kalkanı, düello ve antrenman ödülleri ve rozetler telefonunda hesaplanır.
 
-Çökme ve hata raporları: uygulama çökerse, donarsa ya da bir hata oluşursa ve çökme raporlarına açık rıza verdiysen (açılış ekranındaki isteğe bağlı kutu ya da Profil > Ayarlar > Çökme raporları; varsayılan kapalı), hatanın teknik kaydı (hata türü, ilgili kod satırları, uygulamanın son birkaç adımı), cihaz modeli, iOS ve uygulama sürümü, dil ve saat dilimi ile uygulamaya özel rastgele bir kurulum numarası gönderilir. Kullanıcı adın, hesap kimliğin, fotoğrafların, konumun ve IP adresin gönderilmez; ekran görüntüsü ya da ekran kaydı alınmaz. Rıza vermezsen hiçbir rapor gönderilmez.
+Çökme ve hata raporları: uygulama çökerse, donarsa ya da bir hata oluşursa ve çökme raporlarına açık rıza verdiysen (Profil > Ayarlar > Gizlilik > Çökme raporları; varsayılan kapalı), hatanın teknik kaydı (hata türü, ilgili kod satırları, uygulamanın son birkaç adımı), cihaz modeli, iOS ve uygulama sürümü, dil ve saat dilimi ile uygulamaya özel rastgele bir kurulum numarası gönderilir. Kullanıcı adın, hesap kimliğin, fotoğrafların, konumun ve IP adresin gönderilmez; ekran görüntüsü ya da ekran kaydı alınmaz. Rıza vermezsen hiçbir rapor gönderilmez.
 
 Anlık bildirimler: bildirim izni verdiysen ve topluluğa katıldıysan, Apple'ın bu uygulama ve cihaz için verdiği bildirim anahtarı; yalnızca seni ilgilendiren olayları (yeni takipçi, beğeni, yorum, kartının yeniden paylaşılması, düello ya da rövanş daveti, düello sonucu ve içeriğinle ilgili denetim kararları) telefonuna bildirmek için. Bildirim metninde yorumun içeriği ve gizleme gerekçesi yer almaz. Bildirim türlerini Profil > Ayarlar > Bildirimler bölümünden kapatabilirsin.
 
@@ -54,15 +54,17 @@ Kartın çekildiği konum, garajındaki fotoğrafların orijinalleri, bildirim t
 
 ## 4. İşleme amaçları
 
-Fotoğraftaki aracı tanımak ve kartını oluşturmak; puan, sıralama, haftalık lig, kart düelloları, arkadaşlar, vitrin ve Keşfet gibi topluluk özelliklerini sunmak; hileyi, kötüye kullanımı ve uygunsuz içeriği önlemek; hesabının ve hizmetin güvenliğini sağlamak; şikâyetleri ve kart sorun bildirimlerini incelemek, tanımayı ve araç bilgilerini düzeltmek; yasal yükümlülükleri yerine getirmek; OtoKart Plus aboneliğini ve hediye Plus günlerini yönetmek, abonelere tanınan hakları (günlük spot sayısı, anında doğrulama, Plus görünümü) uygulamak.
+Fotoğraftaki aracı tanımak ve kartını oluşturmak; puan, sıralama, haftalık lig, kart düelloları, arkadaşlar, vitrin ve Keşfet gibi topluluk özelliklerini sunmak; hileyi, kötüye kullanımı ve uygunsuz içeriği önlemek; hesabının ve hizmetin güvenliğini sağlamak; şikâyetleri ve kart sorun bildirimlerini incelemek, tanımayı ve araç bilgilerini düzeltmek; yasal yükümlülükleri yerine getirmek; OtoKart Plus aboneliğini ve hediye Plus günlerini yönetmek, abonelere tanınan hakları (günlük spot sayısı, anında doğrulama, Plus görünümü) uygulamak. Ayrıca izin verdiysen, herkese açık kartlarını OtoKart'ın sosyal medya hesaplarında tanıtım amacıyla paylaşmak.
 
 ## 5. Toplama yöntemi ve hukuki sebepler
 
 Veriler, uygulamayı kullanırken senin girdiğin bilgilerden ve çektiğin fotoğraflardan elektronik ortamda, otomatik yollarla toplanır.
 
-Veriler; KVKK m. 5/2-c uyarınca uygulamanın sunulması için (sözleşmenin kurulması ve ifası), m. 5/2-f uyarınca güvenlik, hile ve kötüye kullanımın önlenmesi için (meşru menfaat), m. 5/2-ç uyarınca yasal yükümlülüklerin (5651 sayılı Kanun kapsamındaki trafik bilgisi saklama dahil) yerine getirilmesi ve m. 5/2-e uyarınca bir hakkın tesisi, kullanılması ya da korunması için işlenir. Çökme ve hata raporları yalnızca açık rızan (m. 5/1) olursa işlenir; rıza açılış ekranında ayrı ve isteğe bağlı bir kutuyla istenir, Profil > Ayarlar > Çökme raporları ile istediğin an geri alınabilir. Yurt dışına aktarım ayrıca açık rızana dayanır (bkz. Kimlere aktarılır).
+Veriler; KVKK m. 5/2-c uyarınca uygulamanın sunulması için (sözleşmenin kurulması ve ifası), m. 5/2-f uyarınca güvenlik, hile ve kötüye kullanımın önlenmesi için (meşru menfaat), m. 5/2-ç uyarınca yasal yükümlülüklerin (5651 sayılı Kanun kapsamındaki trafik bilgisi saklama dahil) yerine getirilmesi ve m. 5/2-e uyarınca bir hakkın tesisi, kullanılması ya da korunması için işlenir. Çökme ve hata raporları yalnızca açık rızan (m. 5/1) olursa işlenir; rıza isteğe bağlıdır, Profil > Ayarlar > Gizlilik > Çökme raporları ile verilir ve istediğin an geri alınabilir. Yurt dışına aktarım ayrıca açık rızana dayanır (bkz. Kimlere aktarılır).
 
-Fotoğraf paylaşımı ve profil fotoğrafı senin tercihine bağlıdır: fotoğraf paylaşımını Profil > Ayarlar > Fotoğraflarımı kim görsün bölümünden istediğin an kapatabilir, profil fotoğrafını kaldırabilirsin.
+Fotoğraf paylaşımı ve profil fotoğrafı senin tercihine bağlıdır: fotoğraf paylaşımını Profil > Ayarlar > Gizlilik > Fotoğraflarımı kim görsün bölümünden istediğin an kapatabilir, profil fotoğrafını kaldırabilirsin.
+
+Herkese açık kartlarının (fotoğraf, araç bilgisi, kullanıcı adın ve ilin) OtoKart'ın sosyal medya hesaplarında tanıtım amacıyla paylaşılması yalnızca ayrıca verdiğin, isteğe bağlı açık rızana dayanır: ilk kartın Keşfet'te herkese açık paylaşıldığında bir kez sorulur, Profil > Ayarlar > Gizlilik > Kartlarım tanıtımda paylaşılabilir bölümünden de verilebilir (KVKK m. 5/1, yurt dışına aktarım için m. 9). Rızanı Profil > Ayarlar > Gizlilik > Kartlarım tanıtımda paylaşılabilir bölümünden istediğin an geri çekebilirsin; geri çekince yeni paylaşım yapılmaz, yapılmış paylaşımlar 7 gün içinde kaldırılır.
 
 Kart görselini ya da hikâye görselini Instagram, WhatsApp gibi başka uygulamalarda paylaşmak senin tercihindir: görsel, paylaşım menüsünde seçtiğin uygulamaya gönderilir ve o uygulamanın koşullarına tabidir. Hikâye görselinde kartın, kullanıcı adın ve davet kodun bulunur; konum ve şehir bulunmaz.
 
@@ -84,7 +86,9 @@ Sentry (Functional Software, Inc.): çökme ve hata raporlarının toplanması (
 
 RevenueCat, Inc.: App Store aboneliklerinin doğrulanması ve yönetimi. Yalnızca OtoKart kullanıcı kimliğin ve abonelik işlem bilgileri işlenir; hizmet sağlayıcı ABD merkezlidir.
 
-Yurt dışına aktarım KVKK m. 9 uyarınca, açılış ekranında koşullardan ayrı olarak istenen açık rızana dayanılarak yapılır (Yurt Dışına Aktarım Açık Rıza Metni); bu rıza, Kurul'un yayımladığı standart sözleşmeler gibi güvencelere ek olarak alınır. Rızanı Profil > Ayarlar > Yurt dışına aktarım rızası bölümünden istediğin an geri çekebilirsin; geri çekersen araç tanıma ve topluluk durur, telefonundaki kartların kalır.
+Meta Platforms (Instagram): yalnızca tanıtımda paylaşım için ayrıca açık rıza verdiysen, seçtiğimiz herkese açık kartın (fotoğraf, araç bilgisi, kullanıcı adın ve ilin) OtoKart'ın hesabında herkese açık olarak yayımlanır. Meta, ABD ve İrlanda merkezlidir; bu paylaşım yurt dışına aktarım sayılır ve dayanağı bu ayrı açık rızadır.
+
+Yurt dışına aktarım KVKK m. 9 uyarınca, açılış ekranındaki onay kutusuyla, aktarım metni ayrıca gösterilerek istenen açık rızana dayanılarak yapılır (Yurt Dışına Aktarım Açık Rıza Metni); bu rıza, Kurul'un yayımladığı standart sözleşmeler gibi güvencelere ek olarak alınır. Rızanı Profil > Ayarlar > Yurt dışına aktarım rızası bölümünden istediğin an geri çekebilirsin; geri çekersen araç tanıma ve topluluk durur, telefonundaki kartların kalır.
 
 Diğer kullanıcılar: kullanıcı adın, ilin, avatarın, biyografin, puanların, kartların (konum hariç), vitrinin, kart açıklamaların ve içindeki #etiketler (etiketler ve kartlarının marka/model bilgisi aramada da bulunur), yorumların ve fotoğraf ayarına göre paylaşılan fotoğrafların uygulamada görünür. Haftalık lig grubundaki kişiler kullanıcı adını, avatarını, ilini ve haftalık lig puanını; düello ya da rövanş daveti gönderdiğin kişi davetini görür; rakibin düello bittiğinde seçtiğin kartları, tur ölçütünü ve sonucu görür. Günün aranan aracını bulduğunda kartın, fotoğraf ayarına göre, o günün bulanlar listesinde de görünür. Takipçi ve takip sayılarını, listelerini, kartlarının beğeni sayısını ve kaydettiğin paylaşımları yalnızca sen görürsün; OtoKart Plus üyesiysen kullanıcı adının yanında Plus rozeti.
 
@@ -116,4 +120,4 @@ Başvurularını [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com) adres
 
 ## 12. Değişiklikler
 
-Bu metin uygulamaya yeni özellikler eklendikçe güncellenir. Esaslı değişiklikler uygulama içinde duyurulur ve gerektiğinde yeniden onayın istenir. Son güncelleme: 02.12.2026.
+Bu metin uygulamaya yeni özellikler eklendikçe güncellenir. Esaslı değişiklikler uygulama içinde duyurulur ve gerektiğinde yeniden onayın istenir. Son güncelleme: 13.12.2026.

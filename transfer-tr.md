@@ -6,7 +6,7 @@ permalink: /transfer-tr/
 
 # OtoKart — Yurt Dışına Aktarım Açık Rıza Metni
 
-**Son güncelleme:** 02.12.2026
+**Son güncelleme:** 13.12.2026
 
 🇬🇧 English: [/otokart-legal/transfer-en/](/otokart-legal/transfer-en/)
 
@@ -14,7 +14,7 @@ permalink: /transfer-tr/
 
 ## 1. Neye rıza veriyorsun
 
-6698 sayılı KVKK m. 9 uyarınca, OtoKart'ın araç tanıma, içerik denetimi, topluluk, giriş, bildirim ve abonelik hizmetlerini sunabilmesi için aşağıda yazan kişisel verilerinin yurt dışındaki hizmet sağlayıcılara aktarılmasına açık rıza vermiş olursun. Bu rıza Kullanım Koşulları'nın kabulünden ayrıdır ve ayrı bir kutuyla istenir.
+6698 sayılı KVKK m. 9 uyarınca, OtoKart'ın araç tanıma, içerik denetimi, topluluk, giriş, bildirim ve abonelik hizmetlerini sunabilmesi için aşağıda yazan kişisel verilerinin yurt dışındaki hizmet sağlayıcılara aktarılmasına açık rıza vermiş olursun. Bu rıza açılış ekranındaki onay kutusuyla istenir; bu metin Kullanım Koşulları'ndan ayrı olarak sunulur ve rızanı koşullardan bağımsız olarak istediğin an geri çekebilirsin.
 
 Bu hizmetler yurt dışındaki sunucularda çalıştığı için rıza vermezsen OtoKart'ın tanıma ve topluluk özellikleri çalışamaz.
 
@@ -44,4 +44,4 @@ Rızanı istediğin an Profil > Ayarlar > Yurt dışına aktarım rızası > Rı
 
 ## 5. Veri sorumlusu
 
-Veri sorumlusu: Mehmet Tuğberk Özsoy. İletişim: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 02.12.2026.
+Veri sorumlusu: Mehmet Tuğberk Özsoy. İletişim: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 13.12.2026.
