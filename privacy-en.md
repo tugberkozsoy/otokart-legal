@@ -6,7 +6,7 @@ permalink: /privacy-en/
 
 # OtoKart — Privacy Policy and KVKK Notice
 
-**Last updated:** 13.12.2026
+**Last updated:** 24.12.2026
 
 *This is a translation. In case of any discrepancy, the Turkish version prevails.*
 
@@ -26,11 +26,11 @@ Account: the app-specific user identifier Apple provides when you sign in with A
 
 Community profile: the username you choose, an optional province you select, your avatar (icon and color, or a profile photo), your optional bio (a short introduction of up to 150 characters) and the cards you place in your showcase.
 
-Cards: the make, model and trim of the recognized vehicle, its rarity, points, date saved, verification status, and the record of who found a vehicle first on OtoKart.
+Cards: the make, model and version of the recognized vehicle, its rarity, points, date saved, verification status, and the record of who found a vehicle first on OtoKart.
 
 Recognition photos: the photo you take or select to recognize a vehicle is sent to our server and to an AI service provider after license plates and faces are automatically blurred on your phone. It is not stored on the server after recognition. For special vehicles such as sports and performance versions, verification can take a few hours; during that time the photo waits only at the AI service provider for verification and is not kept on our server.
 
-Shared photos: the photo of cards you captured with the camera and that were verified (with plates and faces blurred) is stored on the server to be shown in Discover and on your profile, according to your photo setting. Every photo is automatically checked before publication for being a real vehicle photo, inappropriate content, readable plates and clear faces. Photos of cards you add from your gallery are never sent to the server; only you can see those cards on your profile.
+Shared photos: the photo of cards you captured with the camera and that were verified (with plates and faces blurred) is stored on the server to be shown in Discover and on your profile, according to your photo setting. Every photo is automatically checked before publication for being a real vehicle photo, inappropriate content, readable plates and clear faces. Photos of cards you add from your photo library are never sent to the server; only you can see those cards on your profile.
 
 Profile photo: if you add a profile photo, it is stored on the server and shown to other users after passing an inappropriate-content check.
 
@@ -52,11 +52,11 @@ OtoKart does not collect special categories of personal data (health, biometric 
 
 ## 3. Data that stays on your phone
 
-The location where a card was captured, the original photos in your garage, your notification preferences and reminders are stored only on your phone and are not sent to the server. Location is used to show your cards on your map and is not shared with other users. Backing up data stored on your phone is your responsibility; deleting the app deletes this data. Widgets read your streak, weekly theme and mission summary from the app's storage on your phone; they do not connect to the server. Photos taken with the lock screen camera wait only on your phone until you turn them into cards, and are deleted if not turned into a card within 7 days.
+The location where a card was captured, the original photos in your garage, your notification preferences and reminders are stored only on your phone and are not sent to the server. Location is used to show your cards on your map and is not shared with other users. Backing up data stored on your phone is your responsibility; deleting the app deletes this data. Widgets read your streak, weekly theme and goals summary from the app's storage on your phone; they do not connect to the server. Photos you take with the camera, including the Lock Screen camera, wait only on your phone until you turn them into cards, and are deleted if not turned into a card within 7 days.
 
 ## 4. Purposes
 
-Recognizing the vehicle in a photo and creating its card; providing community features such as points, leaderboards, the weekly league, card duels, friends, showcase and Discover; preventing cheating, abuse and inappropriate content; keeping your account and the service secure; reviewing reports and card issue reports, and correcting recognition and vehicle details; meeting legal obligations; managing OtoKart Plus subscriptions and gift Plus days, and applying subscriber benefits (daily spots, instant verification, Plus look). If you allowed it, to feature your public cards on OtoKart's social media accounts for promotion.
+Recognizing the vehicle in a photo and creating its card; providing community features such as points, leaderboards, the weekly league, card duels, friends, showcase and Discover; preventing cheating, abuse and inappropriate content; keeping your account and the service secure; reviewing reports and card issue reports, and correcting recognition and vehicle details; meeting legal obligations; managing OtoKart Plus subscriptions and gift Plus days, and applying subscriber benefits (daily spots, Plus look, collector tools). If you allowed it, to feature your public cards on OtoKart's social media accounts for promotion.
 
 ## 5. Collection method and legal bases
 
@@ -74,7 +74,7 @@ Subscription data is processed to provide the service you purchased (KVKK art. 5
 
 ## 6. Automated checks
 
-Photos to be shared, profile photos, comments and card captions are checked automatically with AI; comments and captions also pass a word filter. Content that does not pass is not published. These checks can make mistakes. If you believe your content was rejected unfairly, you can object by writing to [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com); your objection will be reviewed by a person.
+Photos to be shared, profile photos, comments, card captions and bios are checked automatically with AI; comments and captions also pass a word filter. Content that does not pass is not published. These checks can make mistakes. If you believe your content was rejected unfairly, you can object by writing to [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com); your objection will be reviewed by a person.
 
 ## 7. Who we share data with
 
@@ -90,9 +90,9 @@ RevenueCat, Inc.: verification and management of App Store subscriptions. Only y
 
 Meta Platforms (Instagram): only if you separately consented to being featured, a public card we select (photo, vehicle details, your username and province) is published publicly on OtoKart's account. Meta is based in the US and Ireland; this counts as a transfer abroad and relies on that separate explicit consent.
 
-Transfers abroad are made under KVKK Art. 9 on the basis of your explicit consent, requested on the welcome screen separately from the terms (Explicit Consent for Transfers Abroad); this consent is obtained in addition to safeguards such as the standard contracts published by the Board. You can withdraw it at any time under Profile > Settings > Consent to transfers abroad; if you do, recognition and community features stop and the cards on your phone remain.
+Transfers abroad are made under KVKK Art. 9 on the basis of your explicit consent, requested with the box on the welcome screen, with the transfer text shown separately (Explicit Consent for Transfers Abroad); this consent is obtained in addition to safeguards such as the standard contracts published by the Turkish Personal Data Protection Board. You can withdraw it at any time under Profile > Settings > Consent to transfers abroad; if you do, recognition and community features stop and the cards on your phone remain.
 
-Other users: your username, province, avatar, bio, points, cards (excluding location), showcase, card captions and their #hashtags (hashtags and your cards' make/model are also searchable), comments and, according to your photo setting, your shared photos are visible in the app. People in your weekly league group see your username, avatar, province and weekly league points; the person you send a duel or rematch invitation to sees the invitation; your opponent sees the cards you picked, your round stat and the result once the duel ends. When you find the car of the day, your card also appears in that day's finders list, according to your photo setting. Only you can see your follower and following counts and lists, the like counts on your cards and the posts you save; if you are an OtoKart Plus member, a Plus badge next to your username.
+Other users: your username, province, avatar, bio, points, cards (excluding location), showcase, card captions and their #hashtags (hashtags and your cards' make/model are also searchable), comments and, according to your photo setting, your shared photos are visible in the app. People in your weekly league group see your username, avatar, province and weekly league points; the person you send a duel or rematch invitation to sees the invitation; your opponent sees the cards you picked, your round stat and the result once the duel ends. When you find today's wanted car, your card also appears in that day's finders list, according to your photo setting. Only you can see your follower and following counts and lists, the like counts on your cards and the posts you save; if you are an OtoKart Plus member, others also see a Plus badge next to your username.
 
 Competent authorities: only when legally required and only to the extent necessary.
 
@@ -122,4 +122,4 @@ You can send requests to [otokartdestek@gmail.com](mailto:otokartdestek@gmail.co
 
 ## 12. Changes
 
-This document is updated as new features are added. Material changes are announced in the app and, where necessary, your consent is requested again. Last updated: 13.12.2026.
+This document is updated as new features are added. Material changes are announced in the app and, where necessary, your consent is requested again. Last updated: 24.12.2026.

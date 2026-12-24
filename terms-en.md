@@ -6,7 +6,7 @@ permalink: /terms-en/
 
 # OtoKart — Terms of Use
 
-**Last updated:** 13.12.2026
+**Last updated:** 24.12.2026
 
 *This is a translation. In case of any discrepancy, the Turkish version prevails.*
 
@@ -25,6 +25,8 @@ These terms apply in addition to Apple's Standard End User License Agreement for
 OtoKart is a free-to-download, free-to-play game in which you photograph vehicles you see on the street, turn them into collectible cards and compare with other users. The optional OtoKart Plus subscription offers extra benefits. Features may be changed, improved, temporarily suspended or discontinued over time.
 
 OtoKart is an entertainment app; it is not a vehicle inspection, trading, valuation, insurance or official registry service.
+
+Community features such as Discover, photo sharing, comments, likes, follows, profile photos, invites and duels with friends are available only on the App Store in Türkiye. In other countries OtoKart works as a collection game, and the parts of these documents about community features do not apply there; if you join the weekly league, your username, avatar and points are visible to the players in your group. Mandatory consumer and data protection rights under the law of the country where you live are not affected.
 
 ## 3. Safety: traffic first
 
@@ -68,13 +70,13 @@ OtoKart Plus is an auto-renewing subscription with monthly and yearly options. T
 
 First-time subscribers to the yearly plan may get a 3-day free trial. If you do not cancel before the trial ends, the yearly price is charged at the end of the trial. The app sends a reminder notification one day before the trial ends (if you allowed notifications).
 
-The subscription renews for the same period at the current price unless cancelled at least 24 hours before the end of the period. Cancel and manage it in Settings > Apple Account > Subscriptions; cancellation takes effect at the end of the current period. Refund requests are made to Apple under Apple's rules.
+The subscription renews for the same period at the current price unless canceled at least 24 hours before the end of the period. Cancel and manage it in Settings > Apple Account > Subscriptions; cancellation takes effect at the end of the current period. Refund requests are made to Apple under Apple's rules.
 
-Plus benefits: more recognitions per day, instant verification of special versions, the Plus look (shiny cards, Plus badge, larger showcase), collection tools and one streak shield per month. Benefits and daily limits may change with prior notice for fair use and the sustainability of the service; a change will not affect a paid period you are in to your detriment.
+Plus benefits: more recognitions per day, the Plus look (glossy cards, Plus badge, larger showcase), collector tools and one streak shield per month. Benefits and daily limits may change with prior notice for fair use and the sustainability of the service; a change will not affect a paid period you are in to your detriment.
 
 A card earns everyone the same points, whether or not its owner is a Plus member; Plus gives no special advantage in duels or practice matches. Because Plus members can recognize more vehicles per day, they can add more cards in a day, and those cards' points also count toward total and league points. Gift Plus (for example an invite reward) ends automatically at the stated time and cannot be exchanged for money.
 
-Gift codes: a gift Plus code issued by OtoKart can be used once in Settings > Redeem code. The code's validity, number of uses and number of days are stated with the code; codes cannot be sold, transferred or exchanged for money. Attempts to guess codes are limited.
+Gift codes: a gift Plus code issued by OtoKart can be used once in Settings > Use a code. The code's validity, number of uses and number of days are stated with the code; codes cannot be sold, transferred or exchanged for money. Attempts to guess codes are limited.
 
 Plus benefits cannot be used on an account suspended for breaking the Community Rules; refunds of payments made through Apple are subject to Apple's rules.
 
@@ -102,4 +104,4 @@ These terms may be updated; material changes are announced in the app and, where
 
 These terms are governed by the laws of the Republic of Türkiye. For consumer disputes, consumer arbitration committees and consumer courts have jurisdiction within statutory limits.
 
-Questions: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 13.12.2026.
+Questions: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Last updated: 24.12.2026.

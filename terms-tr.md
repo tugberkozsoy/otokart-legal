@@ -6,7 +6,7 @@ permalink: /terms-tr/
 
 # OtoKart — Kullanım Koşulları
 
-**Son güncelleme:** 13.12.2026
+**Son güncelleme:** 24.12.2026
 
 🇬🇧 English: [/otokart-legal/terms-en/](/otokart-legal/terms-en/)
 
@@ -23,6 +23,8 @@ Bu koşullar, Apple'ın App Store için standart son kullanıcı lisans sözleş
 OtoKart, sokakta gördüğün araçları fotoğraflayıp koleksiyon kartına dönüştürdüğün ve diğer kullanıcılarla karşılaştırdığın, ücretsiz indirilip oynanabilen bir oyundur; isteğe bağlı OtoKart Plus aboneliği ek haklar sunar. Uygulamanın özellikleri zaman içinde değiştirilebilir, geliştirilebilir, geçici olarak durdurulabilir ya da sona erdirilebilir.
 
 OtoKart bir eğlence uygulamasıdır; ekspertiz, araç alım satımı, değerleme, sigorta ya da resmî kayıt hizmeti değildir.
+
+Keşfet, fotoğraf paylaşımı, yorum, beğeni, takip, profil fotoğrafı, davet ve arkadaş düellosu gibi topluluk özellikleri yalnızca Türkiye App Store'unda açıktır. Diğer ülkelerde OtoKart bir koleksiyon oyunu olarak çalışır ve bu metinlerin topluluk özelliklerini anlatan bölümleri orada uygulanmaz; haftalık lige katılırsan kullanıcı adın, avatarın ve puanın grubundaki oyunculara görünür. Yaşadığın ülkenin tüketici ve kişisel veri mevzuatının sana tanıdığı vazgeçilemez haklar saklıdır.
 
 ## 3. Güvenlik: önce trafik
 
@@ -68,7 +70,7 @@ Yıllık planda ilk kez abone olanlara 3 günlük ücretsiz deneme sunulabilir. 
 
 Abonelik, dönem bitmeden en az 24 saat önce iptal edilmezse aynı süre ve güncel ücretle yenilenir. İptal ve yönetim Ayarlar > Apple Hesabı > Abonelikler bölümünden yapılır; iptal, içinde bulunulan dönemin sonunda geçerli olur. İade talepleri Apple'ın kurallarına göre Apple'a yapılır.
 
-Plus hakları: günlük daha fazla tanıma hakkı, özel sürümlerin anında doğrulanması, Plus görünümü (parlak kartlar, Plus rozeti, daha geniş vitrin), koleksiyon araçları ve her ay bir seri kalkanı. Haklar ve günlük sınırlar, adil kullanım ve hizmetin sürdürülebilirliği için önceden duyurularak değiştirilebilir; bir değişiklik içinde bulunulan ücretli dönemi aleyhine etkilemez.
+Plus hakları: günlük daha fazla tanıma hakkı, Plus görünümü (parlak kartlar, Plus rozeti, daha geniş vitrin), koleksiyon araçları ve her ay bir seri kalkanı. Haklar ve günlük sınırlar, adil kullanım ve hizmetin sürdürülebilirliği için önceden duyurularak değiştirilebilir; bir değişiklik içinde bulunulan ücretli dönemi aleyhine etkilemez.
 
 Bir kart, sahibinin Plus üyesi olup olmamasından bağımsız olarak herkese aynı puanı kazandırır; düellolarda ve antrenman maçlarında Plus'a özel bir avantaj yoktur. Plus üyeleri günde daha fazla araç tanıtabildiği için gün içinde daha çok kart ekleyebilir; bu kartların puanı toplam ve lig puanına da yansır. Hediye Plus (örneğin davet ödülü) belirtilen süre sonunda kendiliğinden biter ve paraya çevrilemez.
 
@@ -100,4 +102,4 @@ Bu koşullar güncellenebilir; esaslı değişiklikler uygulama içinde duyurulu
 
 Bu koşullara Türkiye Cumhuriyeti hukuku uygulanır. Tüketici uyuşmazlıklarında yasal sınırlar dahilinde tüketici hakem heyetleri ve tüketici mahkemeleri yetkilidir.
 
-Soruların için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 13.12.2026.
+Soruların için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 24.12.2026.

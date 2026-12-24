@@ -6,7 +6,7 @@ permalink: /privacy-tr/
 
 # OtoKart — Gizlilik Politikası ve KVKK Aydınlatma Metni
 
-**Son güncelleme:** 13.12.2026
+**Son güncelleme:** 24.12.2026
 
 🇬🇧 English: [/otokart-legal/privacy-en/](/otokart-legal/privacy-en/)
 
@@ -50,11 +50,11 @@ OtoKart özel nitelikli kişisel veri (sağlık, biyometrik veri vb.) toplamaz. 
 
 ## 3. Telefonunda kalan veriler
 
-Kartın çekildiği konum, garajındaki fotoğrafların orijinalleri, bildirim tercihlerin ve hatırlatmaların yalnızca telefonunda saklanır, sunucuya gönderilmez. Konum, kartlarını haritada göstermek içindir ve başka kullanıcılarla paylaşılmaz. Telefonunda saklanan verilerin yedeği senin sorumluluğundadır; uygulamayı silersen bu veriler de silinir. Widget'lar seri, haftanın teması ve görev özetini telefondaki uygulama alanından okur; sunucuya bağlanmaz. Kilit ekranı kamerasıyla çektiğin fotoğraflar, karta dönüştürene kadar yalnızca telefonunda bekler ve 7 gün içinde karta dönüştürülmezse silinir.
+Kartın çekildiği konum, garajındaki fotoğrafların orijinalleri, bildirim tercihlerin ve hatırlatmaların yalnızca telefonunda saklanır, sunucuya gönderilmez. Konum, kartlarını haritada göstermek içindir ve başka kullanıcılarla paylaşılmaz. Telefonunda saklanan verilerin yedeği senin sorumluluğundadır; uygulamayı silersen bu veriler de silinir. Widget'lar seri, haftanın teması ve görev özetini telefondaki uygulama alanından okur; sunucuya bağlanmaz. Kamerayla çektiğin fotoğraflar (kilit ekranından çektiklerin de), karta dönüştürene kadar yalnızca telefonunda bekler ve 7 gün içinde karta dönüştürülmezse silinir.
 
 ## 4. İşleme amaçları
 
-Fotoğraftaki aracı tanımak ve kartını oluşturmak; puan, sıralama, haftalık lig, kart düelloları, arkadaşlar, vitrin ve Keşfet gibi topluluk özelliklerini sunmak; hileyi, kötüye kullanımı ve uygunsuz içeriği önlemek; hesabının ve hizmetin güvenliğini sağlamak; şikâyetleri ve kart sorun bildirimlerini incelemek, tanımayı ve araç bilgilerini düzeltmek; yasal yükümlülükleri yerine getirmek; OtoKart Plus aboneliğini ve hediye Plus günlerini yönetmek, abonelere tanınan hakları (günlük spot sayısı, anında doğrulama, Plus görünümü) uygulamak. Ayrıca izin verdiysen, herkese açık kartlarını OtoKart'ın sosyal medya hesaplarında tanıtım amacıyla paylaşmak.
+Fotoğraftaki aracı tanımak ve kartını oluşturmak; puan, sıralama, haftalık lig, kart düelloları, arkadaşlar, vitrin ve Keşfet gibi topluluk özelliklerini sunmak; hileyi, kötüye kullanımı ve uygunsuz içeriği önlemek; hesabının ve hizmetin güvenliğini sağlamak; şikâyetleri ve kart sorun bildirimlerini incelemek, tanımayı ve araç bilgilerini düzeltmek; yasal yükümlülükleri yerine getirmek; OtoKart Plus aboneliğini ve hediye Plus günlerini yönetmek, abonelere tanınan hakları (günlük spot sayısı, Plus görünümü, koleksiyon araçları) uygulamak. Ayrıca izin verdiysen, herkese açık kartlarını OtoKart'ın sosyal medya hesaplarında tanıtım amacıyla paylaşmak.
 
 ## 5. Toplama yöntemi ve hukuki sebepler
 
@@ -72,7 +72,7 @@ Abonelik verileri, satın aldığın hizmetin sunulması için (KVKK m. 5/2-c) v
 
 ## 6. Otomatik denetim
 
-Paylaşılacak fotoğraflar, profil fotoğrafları, yorumlar ve kart açıklamaları yapay zekâ ile otomatik olarak denetlenir; yorum ve açıklamalar ayrıca bir kelime filtresinden geçer. Denetimden geçmeyen içerik yayınlanmaz. Bu denetim hata yapabilir. İçeriğinin haksız yere reddedildiğini düşünürsen [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com) adresine yazarak itiraz edebilirsin; itirazın bir insan tarafından incelenir.
+Paylaşılacak fotoğraflar, profil fotoğrafları, yorumlar, kart açıklamaları ve biyografiler yapay zekâ ile otomatik olarak denetlenir; yorum ve açıklamalar ayrıca bir kelime filtresinden geçer. Denetimden geçmeyen içerik yayınlanmaz. Bu denetim hata yapabilir. İçeriğinin haksız yere reddedildiğini düşünürsen [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com) adresine yazarak itiraz edebilirsin; itirazın bir insan tarafından incelenir.
 
 ## 7. Kimlere aktarılır
 
@@ -90,7 +90,7 @@ Meta Platforms (Instagram): yalnızca tanıtımda paylaşım için ayrıca açı
 
 Yurt dışına aktarım KVKK m. 9 uyarınca, açılış ekranındaki onay kutusuyla, aktarım metni ayrıca gösterilerek istenen açık rızana dayanılarak yapılır (Yurt Dışına Aktarım Açık Rıza Metni); bu rıza, Kurul'un yayımladığı standart sözleşmeler gibi güvencelere ek olarak alınır. Rızanı Profil > Ayarlar > Yurt dışına aktarım rızası bölümünden istediğin an geri çekebilirsin; geri çekersen araç tanıma ve topluluk durur, telefonundaki kartların kalır.
 
-Diğer kullanıcılar: kullanıcı adın, ilin, avatarın, biyografin, puanların, kartların (konum hariç), vitrinin, kart açıklamaların ve içindeki #etiketler (etiketler ve kartlarının marka/model bilgisi aramada da bulunur), yorumların ve fotoğraf ayarına göre paylaşılan fotoğrafların uygulamada görünür. Haftalık lig grubundaki kişiler kullanıcı adını, avatarını, ilini ve haftalık lig puanını; düello ya da rövanş daveti gönderdiğin kişi davetini görür; rakibin düello bittiğinde seçtiğin kartları, tur ölçütünü ve sonucu görür. Günün aranan aracını bulduğunda kartın, fotoğraf ayarına göre, o günün bulanlar listesinde de görünür. Takipçi ve takip sayılarını, listelerini, kartlarının beğeni sayısını ve kaydettiğin paylaşımları yalnızca sen görürsün; OtoKart Plus üyesiysen kullanıcı adının yanında Plus rozeti.
+Diğer kullanıcılar: kullanıcı adın, ilin, avatarın, biyografin, puanların, kartların (konum hariç), vitrinin, kart açıklamaların ve içindeki #etiketler (etiketler ve kartlarının marka/model bilgisi aramada da bulunur), yorumların ve fotoğraf ayarına göre paylaşılan fotoğrafların uygulamada görünür. Haftalık lig grubundaki kişiler kullanıcı adını, avatarını, ilini ve haftalık lig puanını; düello ya da rövanş daveti gönderdiğin kişi davetini görür; rakibin düello bittiğinde seçtiğin kartları, tur ölçütünü ve sonucu görür. Günün aranan aracını bulduğunda kartın, fotoğraf ayarına göre, o günün bulanlar listesinde de görünür. Takipçi ve takip sayılarını, listelerini, kartlarının beğeni sayısını ve kaydettiğin paylaşımları yalnızca sen görürsün. OtoKart Plus üyesiysen kullanıcı adının yanındaki Plus rozetini herkes görür.
 
 Yetkili kurum ve kuruluşlar: yasal bir zorunluluk olduğunda ve yalnızca gerektiği ölçüde.
 
@@ -120,4 +120,4 @@ Başvurularını [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com) adres
 
 ## 12. Değişiklikler
 
-Bu metin uygulamaya yeni özellikler eklendikçe güncellenir. Esaslı değişiklikler uygulama içinde duyurulur ve gerektiğinde yeniden onayın istenir. Son güncelleme: 13.12.2026.
+Bu metin uygulamaya yeni özellikler eklendikçe güncellenir. Esaslı değişiklikler uygulama içinde duyurulur ve gerektiğinde yeniden onayın istenir. Son güncelleme: 24.12.2026.

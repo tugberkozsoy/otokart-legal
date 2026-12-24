@@ -6,7 +6,7 @@ permalink: /rules-tr/
 
 # OtoKart — Topluluk Kuralları
 
-**Son güncelleme:** 13.12.2026
+**Son güncelleme:** 24.12.2026
 
 🇬🇧 English: [/otokart-legal/rules-en/](/otokart-legal/rules-en/)
 
@@ -58,4 +58,4 @@ Paylaştığın fotoğrafların hakları sende kalır. Paylaşarak OtoKart'a bu 
 
 OtoKart'ı kullanmak için en az 13 yaşında olmalısın; 18 yaşından küçüksen velinin bilgisi ve onayı gerekir.
 
-Soruların ve bildirimlerin için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 13.12.2026.
+Soruların ve bildirimlerin için: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 24.12.2026.

@@ -6,7 +6,7 @@ permalink: /transfer-tr/
 
 # OtoKart — Yurt Dışına Aktarım Açık Rıza Metni
 
-**Son güncelleme:** 13.12.2026
+**Son güncelleme:** 24.12.2026
 
 🇬🇧 English: [/otokart-legal/transfer-en/](/otokart-legal/transfer-en/)
 
@@ -44,4 +44,4 @@ Rızanı istediğin an Profil > Ayarlar > Yurt dışına aktarım rızası > Rı
 
 ## 5. Veri sorumlusu
 
-Veri sorumlusu: Mehmet Tuğberk Özsoy. İletişim: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 13.12.2026.
+Veri sorumlusu: Mehmet Tuğberk Özsoy. İletişim: [otokartdestek@gmail.com](mailto:otokartdestek@gmail.com). Son güncelleme: 24.12.2026.
